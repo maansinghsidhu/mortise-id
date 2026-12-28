@@ -182,12 +182,18 @@ class BillingRepository(
     }
 
     private fun queryCatalogAndPurchases() {
-        queryProductsForType(BillingClient.ProductType.SUBS, ProPlanOption.entries.filter {
-            it.productType == BillingClient.ProductType.SUBS
-        })
-        queryProductsForType(BillingClient.ProductType.INAPP, ProPlanOption.entries.filter {
-            it.productType == BillingClient.ProductType.INAPP
-        })
+        queryProductsForType(
+            BillingClient.ProductType.SUBS,
+            ProPlanOption.entries.filter {
+                it.productType == BillingClient.ProductType.SUBS
+            },
+        )
+        queryProductsForType(
+            BillingClient.ProductType.INAPP,
+            ProPlanOption.entries.filter {
+                it.productType == BillingClient.ProductType.INAPP
+            },
+        )
         queryPurchasesOnly()
     }
 

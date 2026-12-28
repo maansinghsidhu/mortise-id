@@ -9,6 +9,10 @@ appId: com.northfield.mortiseid
 - assertVisible:
     id: "sheet_paywall"
 - takeScreenshot: "03-paywall-sheet"
+- scrollUntilVisible:
+    element:
+      id: "btn_enable_pro_preview"
+    direction: DOWN
 - tapOn:
     id: "btn_enable_pro_preview"
 - tapOn:
@@ -25,7 +29,6 @@ appId: com.northfield.mortiseid
     end: "8%, 25%"
 - tapOn:
     id: "btn_generate_hang_tag"
-- back
 - assertVisible:
     id: "card_hang_tag_preview"
 - takeScreenshot: "03-hang-tag-preview"

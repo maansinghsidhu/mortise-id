@@ -494,7 +494,10 @@ class MortiseViewModel @JvmOverloads constructor(
         }
     }
 
-    fun generateAndShareHangTag(context: android.content.Context) {
+    fun generateAndShareHangTag(
+        context: android.content.Context,
+        openShareSheet: Boolean = false,
+    ) {
         val state = uiState.value
         if (!state.isProActive) {
             paywallFlow.value = true
@@ -527,20 +530,24 @@ class MortiseViewModel @JvmOverloads constructor(
             val outFile = File(exportDir, "mortiseid-hang-tag.pdf")
             outFile.writeBytes(pdfBytes)
             snackbarFlow.value = context.getString(R.string.msg_tag_generated)
-            withContext(Dispatchers.Main) {
-                runCatching {
-                    val uri = FileProvider.getUriForFile(
-                        context,
-                        "${context.packageName}.fileprovider",
-                        outFile,
-                    )
-                    val intent = Intent(Intent.ACTION_SEND).apply {
-                        type = "application/pdf"
-                        putExtra(Intent.EXTRA_STREAM, uri)
-                        putExtra(Intent.EXTRA_TEXT, summary)
-                        addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+            if (openShareSheet) {
+                withContext(Dispatchers.Main) {
+                    runCatching {
+                        val uri = FileProvider.getUriForFile(
+                            context,
+                            "${context.packageName}.fileprovider",
+                            outFile,
+                        )
+                        val intent = Intent(Intent.ACTION_SEND).apply {
+                            type = "application/pdf"
+                            putExtra(Intent.EXTRA_STREAM, uri)
+                            putExtra(Intent.EXTRA_TEXT, summary)
+                            addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+                        }
+                        context.startActivity(
+                            Intent.createChooser(intent, context.getString(R.string.hang_tag_title)),
+                        )
                     }
-                    context.startActivity(Intent.createChooser(intent, context.getString(R.string.hang_tag_title)))
                 }
             }
         }

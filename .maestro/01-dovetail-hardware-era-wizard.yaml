@@ -8,7 +8,7 @@ appId: com.northfield.mortiseid
     id: "btn_joint_hand"
 - swipe:
     start: "8%, 75%"
-    end: "8%, 30%"
+    end: "8%, 25%"
 - tapOn:
     id: "btn_wizard_next"
 - assertVisible:
@@ -22,11 +22,19 @@ appId: com.northfield.mortiseid
 - tapOn:
     id: "chip_screw_hand_filed_off_center_slot"
 - swipe:
+    start: "8%, 80%"
+    end: "8%, 20%"
+- swipe:
     start: "8%, 75%"
-    end: "8%, 30%"
+    end: "8%, 35%"
+- assertVisible:
+    id: "btn_flip_era_card"
 - tapOn:
     id: "btn_flip_era_card"
 - takeScreenshot: "01-era-flip-card"
+- swipe:
+    start: "8%, 75%"
+    end: "8%, 35%"
 - tapOn:
     id: "btn_save_piece"
 - assertVisible:

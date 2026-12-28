@@ -48,9 +48,19 @@ class JoineryAiRepository(
                 .generativeModel("gemini-2.5-flash")
 
             val prompt = buildString {
-                appendLine("You are an expert antique furniture conservator analyzing macro joinery, saw marks, wood grain, and maker stamps.")
-                appendLine("Return ONLY valid JSON with exact keys: suspectedEra, woodSpeciesGuess, joineryObservation, workshopOrigin, hardwareVerdict, confidenceNotes.")
-                appendLine("Wizard evidence baseline: dovetail=${evidence.dovetail}, saw=${evidence.sawMark}, veneer=${evidence.veneer}, hardware=${evidence.hardwareScrew}, species=${evidence.species}.")
+                appendLine(
+                    "You are an expert antique furniture conservator analyzing macro " +
+                        "joinery, saw marks, wood grain, and maker stamps.",
+                )
+                appendLine(
+                    "Return ONLY valid JSON with exact keys: suspectedEra, woodSpeciesGuess, " +
+                        "joineryObservation, workshopOrigin, hardwareVerdict, confidenceNotes.",
+                )
+                appendLine(
+                    "Wizard evidence baseline: dovetail=${evidence.dovetail}, " +
+                        "saw=${evidence.sawMark}, veneer=${evidence.veneer}, " +
+                        "hardware=${evidence.hardwareScrew}, species=${evidence.species}.",
+                )
                 if (userHint.isNotBlank()) {
                     appendLine("Inspector note: ${userHint.take(280)}")
                 }

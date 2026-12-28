@@ -84,12 +84,14 @@ object FurnitureDatingEngine {
         if (evidence.dovetail == DovetailType.KNAPP_SCALLOP &&
             evidence.sawMark == SawMarkType.PIT_HAND_RECIPROCATING
         ) {
-            flags += "Knapp scallop-dowel joinery (pat. 1867) rarely coexists with pre-1855 pit-saw marks; inspect secondary boards."
+            flags += "Knapp scallop-dowel joinery (pat. 1867) rarely coexists with " +
+                "pre-1855 pit-saw marks; inspect secondary boards."
         }
         if (evidence.veneer == VeneerType.LAMINATE_PARTICLE &&
             (isHandJoint || evidence.dovetail == DovetailType.KNAPP_SCALLOP)
         ) {
-            flags += "Modern substrate conflicts with 19th-century drawer joinery; verify drawer box authenticity."
+            flags += "Modern substrate conflicts with 19th-century drawer joinery; " +
+                "verify drawer box authenticity."
         }
         if (evidence.sawMark == SawMarkType.PIT_HAND_RECIPROCATING &&
             evidence.veneer == VeneerType.ROTARY_THIN_VENEER
@@ -138,11 +140,16 @@ object FurnitureDatingEngine {
     private fun collectPrimaryTells(evidence: InspectionEvidence): List<String> {
         val pitchText = "1:${((evidence.caliperRatio * 10f).roundToInt() / 10f)}"
         val kerfText = "${((evidence.kerfMm * 10f).roundToInt() / 10f)} mm"
+        val dovetailName = evidence.dovetail.name.replace('_', ' ').lowercase()
+        val sawName = evidence.sawMark.name.replace('_', ' ').lowercase()
+        val screwName = evidence.hardwareScrew.name.replace('_', ' ').lowercase()
+        val veneerName = evidence.veneer.name.replace('_', ' ').lowercase()
+        val pullName = evidence.pullMotif.name.replace('_', ' ').lowercase()
         return listOf(
-            "Dovetail geometry: ${evidence.dovetail.name.replace('_', ' ').lowercase()} ($pitchText pitch, $kerfText kerf)",
-            "Saw witness marks: ${evidence.sawMark.name.replace('_', ' ').lowercase()}",
-            "Fastener profile: ${evidence.hardwareScrew.name.replace('_', ' ').lowercase()}",
-            "Substrate & pulls: ${evidence.veneer.name.replace('_', ' ').lowercase()} / ${evidence.pullMotif.name.replace('_', ' ').lowercase()}",
+            "Dovetail geometry: $dovetailName ($pitchText pitch, $kerfText kerf)",
+            "Saw witness marks: $sawName",
+            "Fastener profile: $screwName",
+            "Substrate & pulls: $veneerName / $pullName",
         )
     }
 

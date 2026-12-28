@@ -38,17 +38,17 @@ import androidx.compose.ui.semantics.testTagsAsResourceId
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import com.northfield.mortiseid.R
+import com.northfield.mortiseid.domain.model.ComparatorMode
 import com.northfield.mortiseid.domain.model.DovetailType
 import com.northfield.mortiseid.domain.model.HardwareScrewType
 import com.northfield.mortiseid.domain.model.PullCasterMotif
 import com.northfield.mortiseid.domain.model.SawMarkType
 import com.northfield.mortiseid.domain.model.VeneerType
 import com.northfield.mortiseid.domain.model.WoodSpeciesId
+import com.northfield.mortiseid.domain.model.toComparatorMode
 import com.northfield.mortiseid.ui.MortiseUiState
-import com.northfield.mortiseid.ui.components.ComparatorMode
 import com.northfield.mortiseid.ui.components.EraTimelineFlipCard
 import com.northfield.mortiseid.ui.components.JoineryComparatorCanvas
-import com.northfield.mortiseid.ui.components.toComparatorMode
 
 @OptIn(ExperimentalLayoutApi::class, ExperimentalComposeUiApi::class)
 @Composable

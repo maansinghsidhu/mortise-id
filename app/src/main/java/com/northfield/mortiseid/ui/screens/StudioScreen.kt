@@ -370,7 +370,9 @@ fun StudioScreen(
                 OutlinedButton(
                     onClick = {
                         runCatching {
-                            val url = "https://maansinghsidhu.github.io/northfield-software-ltd/privacy-policy.html#mortise-id"
+                            val url =
+                                "https://maansinghsidhu.github.io/northfield-software-ltd/" +
+                                    "privacy-policy.html#mortise-id"
                             context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)))
                         }
                     },

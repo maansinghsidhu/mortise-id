@@ -69,6 +69,18 @@ enum class WoodSpeciesId {
     CHERRY,
 }
 
+enum class ComparatorMode {
+    HAND_CUT,
+    KNAPP_SCALLOP,
+    MACHINE_ROUTER,
+}
+
+fun DovetailType.toComparatorMode(): ComparatorMode = when (this) {
+    DovetailType.HAND_CUT_IRREGULAR, DovetailType.HAND_CUT_FINE -> ComparatorMode.HAND_CUT
+    DovetailType.KNAPP_SCALLOP -> ComparatorMode.KNAPP_SCALLOP
+    DovetailType.MACHINE_HALF_BLIND, DovetailType.DOWEL_OR_RABBET -> ComparatorMode.MACHINE_ROUTER
+}
+
 @Serializable
 data class InspectionEvidence(
     val dovetail: DovetailType = DovetailType.KNAPP_SCALLOP,

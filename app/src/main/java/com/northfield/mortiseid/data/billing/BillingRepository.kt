@@ -122,27 +122,36 @@ class BillingRepository(
         plan: ProPlanOption,
     ): Boolean {
         val details = cachedProducts[plan.productId]
-        if (!billingClient.isReady || details == null) {
-            _state.update {
-                it.copy(statusMessage = "Play Store product catalog unavailable in offline environment.")
-            }
-            return false
+        val offerToken = if (plan.productType == BillingClient.ProductType.SUBS) {
+            details?.subscriptionOfferDetails?.firstOrNull()?.offerToken
+        } else {
+            ""
         }
-        val productParamsBuilder = BillingFlowParams.ProductDetailsParams.newBuilder()
-            .setProductDetails(details)
-        if (plan.productType == BillingClient.ProductType.SUBS) {
-            val offerToken = details.subscriptionOfferDetails?.firstOrNull()?.offerToken
-            if (offerToken.isNullOrBlank()) {
+        val launched = when {
+            !billingClient.isReady || details == null -> {
+                _state.update {
+                    it.copy(statusMessage = "Play Store product catalog unavailable in offline environment.")
+                }
+                false
+            }
+            plan.productType == BillingClient.ProductType.SUBS && offerToken.isNullOrBlank() -> {
                 _state.update { it.copy(statusMessage = "Subscription offer not configured yet.") }
-                return false
+                false
             }
-            productParamsBuilder.setOfferToken(offerToken)
+            else -> {
+                val productParamsBuilder = BillingFlowParams.ProductDetailsParams.newBuilder()
+                    .setProductDetails(details)
+                if (plan.productType == BillingClient.ProductType.SUBS && !offerToken.isNullOrBlank()) {
+                    productParamsBuilder.setOfferToken(offerToken)
+                }
+                val flowParams = BillingFlowParams.newBuilder()
+                    .setProductDetailsParamsList(listOf(productParamsBuilder.build()))
+                    .build()
+                billingClient.launchBillingFlow(activity, flowParams).responseCode ==
+                    BillingClient.BillingResponseCode.OK
+            }
         }
-        val flowParams = BillingFlowParams.newBuilder()
-            .setProductDetailsParamsList(listOf(productParamsBuilder.build()))
-            .build()
-        val result = billingClient.launchBillingFlow(activity, flowParams)
-        return result.responseCode == BillingClient.BillingResponseCode.OK
+        return launched
     }
 
     fun restorePurchases() {

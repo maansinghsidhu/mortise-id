@@ -2,6 +2,8 @@ package com.northfield.mortiseid
 
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.onAllNodesWithTag
+import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
@@ -49,12 +51,20 @@ class MortiseUiTest {
 
         composeRule.onNodeWithTag("nav_studio").performClick()
         composeRule.onNodeWithTag("switch_pro_preview").performScrollTo().performClick()
+        composeRule.waitUntil(timeoutMillis = 5_000) {
+            composeRule.onAllNodesWithText("MortiseID Pro Active").fetchSemanticsNodes().isNotEmpty()
+        }
+
         composeRule.onNodeWithTag("btn_run_ai_inspect").performScrollTo().performClick()
-        composeRule.waitForIdle()
+        composeRule.waitUntil(timeoutMillis = 5_000) {
+            composeRule.onAllNodesWithTag("card_ai_result").fetchSemanticsNodes().isNotEmpty()
+        }
         composeRule.onNodeWithTag("card_ai_result").performScrollTo().assertIsDisplayed()
 
         composeRule.onNodeWithTag("btn_generate_hang_tag").performScrollTo().performClick()
-        composeRule.waitForIdle()
+        composeRule.waitUntil(timeoutMillis = 5_000) {
+            composeRule.onAllNodesWithTag("card_hang_tag_preview").fetchSemanticsNodes().isNotEmpty()
+        }
         composeRule.onNodeWithTag("card_hang_tag_preview").performScrollTo().assertIsDisplayed()
     }
 }

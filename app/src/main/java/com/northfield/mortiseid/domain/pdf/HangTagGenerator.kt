@@ -71,8 +71,10 @@ object HangTagGenerator {
             canvas.drawText("MORTISEID · PROVENANCE HANG-TAG", 56f, 82f, subPaint)
             canvas.drawText(spec.title.take(42), 56f, 118f, titlePaint)
             canvas.drawText("Era: ${spec.eraWindow} · ${spec.eraLabel}", 56f, 152f, bodyPaint)
+            val summaryLine = "Timber: ${spec.woodSpecies} | Confidence: ${spec.confidencePercent}% | " +
+                "Tag: $${"%.0f".format(spec.retailPriceUsd)}"
             canvas.drawText(
-                "Timber: ${spec.woodSpecies} | Confidence: ${spec.confidencePercent}% | Tag: $${"%.0f".format(spec.retailPriceUsd)}",
+                summaryLine,
                 56f,
                 178f,
                 bodyPaint,

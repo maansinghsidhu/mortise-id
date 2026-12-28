@@ -12,7 +12,6 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
@@ -52,21 +51,9 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.unit.dp
 import com.northfield.mortiseid.R
-import com.northfield.mortiseid.domain.model.DovetailType
+import com.northfield.mortiseid.domain.model.ComparatorMode
 import com.northfield.mortiseid.domain.model.EraDatingVerdict
 import kotlin.math.roundToInt
-
-enum class ComparatorMode {
-    HAND_CUT,
-    KNAPP_SCALLOP,
-    MACHINE_ROUTER,
-}
-
-fun DovetailType.toComparatorMode(): ComparatorMode = when (this) {
-    DovetailType.HAND_CUT_IRREGULAR, DovetailType.HAND_CUT_FINE -> ComparatorMode.HAND_CUT
-    DovetailType.KNAPP_SCALLOP -> ComparatorMode.KNAPP_SCALLOP
-    DovetailType.MACHINE_HALF_BLIND, DovetailType.DOWEL_OR_RABBET -> ComparatorMode.MACHINE_ROUTER
-}
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable

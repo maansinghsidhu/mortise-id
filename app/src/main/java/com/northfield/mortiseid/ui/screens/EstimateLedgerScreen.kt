@@ -129,19 +129,11 @@ fun EstimateLedgerScreen(
         }
 
         if (state.walkthroughs.size > 1) {
-            FlowRow(
-                horizontalArrangement = Arrangement.spacedBy(8.dp),
-                verticalArrangement = Arrangement.spacedBy(6.dp),
-            ) {
-                state.walkthroughs.forEach { wt ->
-                    FilterChip(
-                        selected = wt.id == state.prefs.activeWalkthroughId,
-                        onClick = { onSelectWalkthrough(wt.id) },
-                        label = { Text(wt.name) },
-                        modifier = Modifier.heightIn(min = 48.dp),
-                    )
-                }
-            }
+            WalkthroughFilterRow(
+                walkthroughs = state.walkthroughs,
+                activeId = state.prefs.activeWalkthroughId,
+                onSelectWalkthrough = onSelectWalkthrough,
+            )
         }
 
         Card(
@@ -311,8 +303,12 @@ fun EstimateLedgerScreen(
                             verticalArrangement = Arrangement.spacedBy(3.dp),
                         ) {
                             Text(piece.title, style = MaterialTheme.typography.titleMedium)
+                            val retailInt = piece.estimatedRetailUsd.toInt()
+                            val pieceSubtitle =
+                                "${piece.eraStartYear}-${piece.eraEndYear} · " +
+                                    "${piece.confidencePercent}% · $$retailInt"
                             Text(
-                                text = "${piece.eraStartYear}-${piece.eraEndYear} · ${piece.confidencePercent}% · $${piece.estimatedRetailUsd.toInt()}",
+                                text = pieceSubtitle,
                                 style = MaterialTheme.typography.bodyMedium.merge(
                                     TextStyle(fontFeatureSettings = "tnum"),
                                 ),
@@ -452,6 +448,28 @@ private fun MetricBadge(
             text = value,
             style = MaterialTheme.typography.titleMedium.merge(TextStyle(fontFeatureSettings = "tnum")),
         )
+    }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun WalkthroughFilterRow(
+    walkthroughs: List<com.northfield.mortiseid.data.local.EstateWalkthroughEntity>,
+    activeId: String,
+    onSelectWalkthrough: (String) -> Unit,
+) {
+    FlowRow(
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        verticalArrangement = Arrangement.spacedBy(6.dp),
+    ) {
+        walkthroughs.forEach { wt ->
+            FilterChip(
+                selected = wt.id == activeId,
+                onClick = { onSelectWalkthrough(wt.id) },
+                label = { Text(wt.name) },
+                modifier = Modifier.heightIn(min = 48.dp),
+            )
+        }
     }
 }
 

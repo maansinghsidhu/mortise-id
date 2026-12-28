@@ -4,7 +4,6 @@ import com.northfield.mortiseid.domain.model.DovetailType
 import com.northfield.mortiseid.domain.model.EraDatingVerdict
 import com.northfield.mortiseid.domain.model.HardwareScrewType
 import com.northfield.mortiseid.domain.model.InspectionEvidence
-import com.northfield.mortiseid.domain.model.PullCasterMotif
 import com.northfield.mortiseid.domain.model.SawMarkType
 import com.northfield.mortiseid.domain.model.VeneerType
 import kotlin.math.abs
@@ -57,7 +56,14 @@ object FurnitureDatingEngine {
     }
 
     private fun buildSignals(evidence: InspectionEvidence): List<WeightedInterval> {
-        val kerfBonus = if (evidence.kerfMm <= 0.85f) -6 else if (evidence.kerfMm >= 1.6f) 8 else 0
+        val kerfBonus =
+            if (evidence.kerfMm <= 0.85f) {
+                -6
+            } else if (evidence.kerfMm >= 1.6f) {
+                8
+            } else {
+                0
+            }
         val dovetailStart = (evidence.dovetail.eraMin + kerfBonus).coerceIn(1750, 1980)
         val dovetailEnd = (evidence.dovetail.eraMax + kerfBonus).coerceIn(dovetailStart + 10, 1985)
 

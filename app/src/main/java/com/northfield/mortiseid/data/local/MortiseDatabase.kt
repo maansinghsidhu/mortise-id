@@ -23,14 +23,12 @@ abstract class MortiseDatabase : RoomDatabase() {
         @Volatile
         private var instance: MortiseDatabase? = null
 
-        fun getInstance(context: Context): MortiseDatabase {
-            return instance ?: synchronized(this) {
-                instance ?: Room.databaseBuilder(
-                    context.applicationContext,
-                    MortiseDatabase::class.java,
-                    "mortise_id.db",
-                ).build().also { instance = it }
-            }
+        fun getInstance(context: Context): MortiseDatabase = instance ?: synchronized(this) {
+            instance ?: Room.databaseBuilder(
+                context.applicationContext,
+                MortiseDatabase::class.java,
+                "mortise_id.db",
+            ).build().also { instance = it }
         }
     }
 }

@@ -35,24 +35,22 @@ object HangTagGenerator {
         }
     }.trimEnd()
 
-    fun generatePdfBytes(spec: HangTagSpec): ByteArray {
-        return runCatching {
-            val doc = PdfDocument()
-            try {
-                val pageInfo = PdfDocument.PageInfo.Builder(595, 842, 1).create()
-                val page = doc.startPage(pageInfo)
-                drawHangTagPage(page.canvas, spec)
-                doc.finishPage(page)
-                ByteArrayOutputStream().use { out ->
-                    doc.writeTo(out)
-                    out.toByteArray()
-                }
-            } finally {
-                runCatching { doc.close() }
+    fun generatePdfBytes(spec: HangTagSpec): ByteArray = runCatching {
+        val doc = PdfDocument()
+        try {
+            val pageInfo = PdfDocument.PageInfo.Builder(595, 842, 1).create()
+            val page = doc.startPage(pageInfo)
+            drawHangTagPage(page.canvas, spec)
+            doc.finishPage(page)
+            ByteArrayOutputStream().use { out ->
+                doc.writeTo(out)
+                out.toByteArray()
             }
-        }.getOrElse {
-            formatTextSummary(spec).toByteArray(Charsets.UTF_8)
+        } finally {
+            runCatching { doc.close() }
         }
+    }.getOrElse {
+        formatTextSummary(spec).toByteArray(Charsets.UTF_8)
     }
 
     private fun drawHangTagPage(
@@ -88,8 +86,9 @@ object HangTagGenerator {
         canvas.drawText("MORTISEID · PROVENANCE HANG-TAG", 56f, 82f, subPaint)
         canvas.drawText(spec.title.take(42), 56f, 118f, titlePaint)
         canvas.drawText("Era: ${spec.eraWindow} · ${spec.eraLabel}", 56f, 152f, bodyPaint)
-        val summaryLine = "Timber: ${spec.woodSpecies} | Confidence: ${spec.confidencePercent}% | " +
-            "Tag: $${"%.0f".format(spec.retailPriceUsd)}"
+        val summaryLine =
+            "Timber: ${spec.woodSpecies} | Confidence: ${spec.confidencePercent}% | " +
+                "Tag: $${"%.0f".format(spec.retailPriceUsd)}"
         canvas.drawText(summaryLine, 56f, 178f, bodyPaint)
         canvas.drawText("Walkthrough: ${spec.walkthroughName}", 56f, 204f, bodyPaint)
 

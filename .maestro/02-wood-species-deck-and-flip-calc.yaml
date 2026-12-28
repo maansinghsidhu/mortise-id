@@ -1,0 +1,35 @@
+appId: com.northfield.mortiseid
+---
+- launchApp:
+    clearState: true
+- tapOn:
+    id: "nav_species"
+- assertVisible:
+    id: "canvas_wood_patina"
+- tapOn:
+    id: "chip_deck_tiger_oak"
+- assertVisible: ".*Tiger Oak.*"
+- takeScreenshot: "02-species-tiger-oak"
+- swipe:
+    start: "8%, 75%"
+    end: "8%, 25%"
+- tapOn:
+    id: "btn_apply_species"
+- tapOn:
+    id: "nav_estimate"
+- assertVisible:
+    id: "input_calc_ask_price"
+- tapOn:
+    id: "chip_cond_veneer_loss_wobble"
+- swipe:
+    start: "8%, 75%"
+    end: "8%, 25%"
+- assertVisible:
+    id: "txt_calc_roi"
+- tapOn:
+    id: "btn_add_estimate_ledger"
+- swipe:
+    start: "8%, 75%"
+    end: "8%, 25%"
+- assertVisible: ".*Tiger Oak.*"
+- takeScreenshot: "02-estimate-ledger"

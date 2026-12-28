@@ -1,0 +1,48 @@
+appId: com.northfield.mortiseid
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: "canvas_joinery_comparator"
+- tapOn:
+    id: "btn_joint_hand"
+- swipe:
+    start: "8%, 75%"
+    end: "8%, 25%"
+- tapOn:
+    id: "btn_wizard_next"
+- assertVisible:
+    id: "chip_saw_pit_hand_reciprocating"
+- tapOn:
+    id: "chip_saw_pit_hand_reciprocating"
+- tapOn:
+    id: "btn_wizard_next"
+- assertVisible:
+    id: "chip_screw_hand_filed_off_center_slot"
+- tapOn:
+    id: "chip_screw_hand_filed_off_center_slot"
+- swipe:
+    start: "8%, 80%"
+    end: "8%, 20%"
+- swipe:
+    start: "8%, 75%"
+    end: "8%, 35%"
+- assertVisible:
+    id: "btn_flip_era_card"
+- tapOn:
+    id: "btn_flip_era_card"
+- takeScreenshot: "01-era-flip-card"
+- swipe:
+    start: "8%, 75%"
+    end: "8%, 35%"
+- tapOn:
+    id: "btn_save_piece"
+- assertVisible:
+    id: "dialog_save_piece"
+- tapOn:
+    id: "input_piece_title"
+- inputText: "Federal Walnut Chest"
+- hideKeyboard
+- tapOn:
+    id: "btn_confirm_save_piece"
+- takeScreenshot: "01-wizard-saved"

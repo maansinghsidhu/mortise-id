@@ -15,10 +15,13 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.Share
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
@@ -47,6 +50,7 @@ fun StudioScreen(
     onPickPhoto: (Uri?) -> Unit,
     onRunAiInspect: (Uri?, String) -> Unit,
     onGenerateHangTag: () -> Unit,
+    onShareHangTagPdf: () -> Unit,
     onOpenPaywall: () -> Unit,
     onGoogleSignIn: (Activity) -> Unit,
     onSyncCloud: () -> Unit,
@@ -239,13 +243,27 @@ fun StudioScreen(
                             .fillMaxWidth()
                             .testTag("card_hang_tag_preview"),
                     ) {
-                        Text(
-                            text = tagSummary,
-                            style = MaterialTheme.typography.bodyMedium.merge(
-                                TextStyle(fontFeatureSettings = "tnum"),
-                            ),
+                        Column(
                             modifier = Modifier.padding(12.dp),
-                        )
+                            verticalArrangement = Arrangement.spacedBy(8.dp),
+                        ) {
+                            Text(
+                                text = tagSummary,
+                                style = MaterialTheme.typography.bodyMedium.merge(
+                                    TextStyle(fontFeatureSettings = "tnum"),
+                                ),
+                            )
+                            OutlinedButton(
+                                onClick = onShareHangTagPdf,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .heightIn(min = 48.dp)
+                                    .testTag("btn_share_hang_tag_pdf"),
+                            ) {
+                                Icon(Icons.Outlined.Share, contentDescription = null)
+                                Text(stringResource(R.string.hang_tag_title))
+                            }
+                        }
                     }
                 }
             }

@@ -37,7 +37,6 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -76,19 +75,19 @@ fun EstimateLedgerScreen(
     modifier: Modifier = Modifier,
 ) {
     var askText by rememberSaveable { mutableStateOf(state.restorationInputs.askPriceUsd.toInt().toString()) }
-    var piecePendingPhoto by remember { mutableStateOf<FurniturePieceEntity?>(null) }
-    var piecePendingDelete by remember { mutableStateOf<FurniturePieceEntity?>(null) }
+    var piecePendingPhotoId by rememberSaveable { mutableStateOf<String?>(null) }
+    var piecePendingDeleteId by rememberSaveable { mutableStateOf<String?>(null) }
     var newWtName by rememberSaveable { mutableStateOf("") }
     var newWtLocation by rememberSaveable { mutableStateOf("") }
 
     val photoPicker = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.PickVisualMedia(),
     ) { uri ->
-        val target = piecePendingPhoto
+        val target = piecePendingPhotoId?.let { id -> state.pieces.firstOrNull { it.id == id } }
         if (uri != null && target != null) {
             onAttachPhoto(target, uri)
         }
-        piecePendingPhoto = null
+        piecePendingPhotoId = null
     }
 
     val activeWalkthroughName = state.walkthroughs.firstOrNull {
@@ -216,15 +215,45 @@ fun EstimateLedgerScreen(
                 }
 
                 val est = state.restorationEstimate
-                Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                    MetricBadge(stringResource(R.string.metric_stripper), "${est.stripperLiters} L")
-                    MetricBadge(stringResource(R.string.metric_shellac), "${est.shellacGrams.toInt()} g")
-                    MetricBadge(stringResource(R.string.metric_veneer_patch), "${est.veneerPatchSqCm} cm²")
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                ) {
+                    MetricBadge(
+                        label = stringResource(R.string.metric_stripper),
+                        value = "${est.stripperLiters} L",
+                        modifier = Modifier.weight(1f),
+                    )
+                    MetricBadge(
+                        label = stringResource(R.string.metric_shellac),
+                        value = "${est.shellacGrams.toInt()} g",
+                        modifier = Modifier.weight(1f),
+                    )
+                    MetricBadge(
+                        label = stringResource(R.string.metric_veneer_patch),
+                        value = "${est.veneerPatchSqCm} cm²",
+                        modifier = Modifier.weight(1f),
+                    )
                 }
-                Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                    MetricBadge(stringResource(R.string.metric_max_bid), "$${est.recommendedMaxBidUsd.toInt()}")
-                    MetricBadge(stringResource(R.string.metric_est_retail), "$${est.estimatedRetailUsd.toInt()}")
-                    MetricBadge(stringResource(R.string.metric_net_profit), "$${est.projectedNetProfitUsd.toInt()}")
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                ) {
+                    MetricBadge(
+                        label = stringResource(R.string.metric_max_bid),
+                        value = "$${est.recommendedMaxBidUsd.toInt()}",
+                        modifier = Modifier.weight(1f),
+                    )
+                    MetricBadge(
+                        label = stringResource(R.string.metric_est_retail),
+                        value = "$${est.estimatedRetailUsd.toInt()}",
+                        modifier = Modifier.weight(1f),
+                    )
+                    MetricBadge(
+                        label = stringResource(R.string.metric_net_profit),
+                        value = "$${est.projectedNetProfitUsd.toInt()}",
+                        modifier = Modifier.weight(1f),
+                    )
                 }
                 Text(
                     text = stringResource(R.string.metric_roi, est.roiPercent),
@@ -245,200 +274,260 @@ fun EstimateLedgerScreen(
             }
         }
 
-        Row(
-            modifier = Modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.SpaceBetween,
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            Text(stringResource(R.string.ledger_title), style = MaterialTheme.typography.titleLarge)
-            if (state.pieces.isNotEmpty()) {
-                OutlinedButton(
-                    onClick = onExportCsv,
-                    modifier = Modifier
-                        .heightIn(min = 48.dp)
-                        .testTag("btn_export_csv"),
-                ) {
-                    Icon(Icons.Outlined.Share, contentDescription = null)
-                    Text(stringResource(R.string.btn_export_csv))
-                }
+        PieceLedgerSection(
+            pieces = state.pieces,
+            onExportCsv = onExportCsv,
+            onPickPhotoForPiece = { piece ->
+                piecePendingPhotoId = piece.id
+                photoPicker.launch(
+                    PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly),
+                )
+            },
+            onRequestDeletePiece = { piece -> piecePendingDeleteId = piece.id },
+        )
+    }
+
+    if (state.showNewWalkthroughDialog) {
+        NewWalkthroughDialog(
+            name = newWtName,
+            location = newWtLocation,
+            onNameChange = { newWtName = it },
+            onLocationChange = { newWtLocation = it },
+            onConfirm = {
+                onCreateWalkthrough(newWtName, newWtLocation)
+                newWtName = ""
+                newWtLocation = ""
+            },
+            onDismiss = onDismissNewWalkthrough,
+        )
+    }
+
+    val toDelete = piecePendingDeleteId?.let { id -> state.pieces.firstOrNull { it.id == id } }
+    if (toDelete != null) {
+        DeletePieceDialog(
+            piece = toDelete,
+            onConfirm = {
+                onDeletePiece(toDelete.id)
+                piecePendingDeleteId = null
+            },
+            onDismiss = { piecePendingDeleteId = null },
+        )
+    }
+}
+
+@OptIn(ExperimentalComposeUiApi::class)
+@Composable
+private fun PieceLedgerSection(
+    pieces: List<FurniturePieceEntity>,
+    onExportCsv: () -> Unit,
+    onPickPhotoForPiece: (FurniturePieceEntity) -> Unit,
+    onRequestDeletePiece: (FurniturePieceEntity) -> Unit,
+) {
+    Row(
+        modifier = Modifier.fillMaxWidth(),
+        horizontalArrangement = Arrangement.SpaceBetween,
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Text(stringResource(R.string.ledger_title), style = MaterialTheme.typography.titleLarge)
+        if (pieces.isNotEmpty()) {
+            OutlinedButton(
+                onClick = onExportCsv,
+                modifier = Modifier
+                    .heightIn(min = 48.dp)
+                    .testTag("btn_export_csv"),
+            ) {
+                Icon(Icons.Outlined.Share, contentDescription = null)
+                Text(stringResource(R.string.btn_export_csv))
             }
         }
+    }
 
-        if (state.pieces.isEmpty()) {
+    if (pieces.isEmpty()) {
+        Card(
+            modifier = Modifier
+                .fillMaxWidth()
+                .testTag("card_ledger_empty"),
+            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
+        ) {
+            Column(
+                modifier = Modifier.padding(16.dp),
+                verticalArrangement = Arrangement.spacedBy(6.dp),
+            ) {
+                Text(stringResource(R.string.ledger_empty_title), style = MaterialTheme.typography.titleMedium)
+                Text(
+                    stringResource(R.string.ledger_empty_body),
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        }
+    } else {
+        pieces.forEach { piece ->
             Card(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .testTag("card_ledger_empty"),
+                    .testTag("card_piece_${piece.id}"),
                 colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
             ) {
-                Column(
-                    modifier = Modifier.padding(16.dp),
-                    verticalArrangement = Arrangement.spacedBy(6.dp),
-                ) {
-                    Text(stringResource(R.string.ledger_empty_title), style = MaterialTheme.typography.titleMedium)
-                    Text(
-                        stringResource(R.string.ledger_empty_body),
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
-                }
-            }
-        } else {
-            state.pieces.forEach { piece ->
-                Card(
+                Row(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .testTag("card_piece_${piece.id}"),
-                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
+                        .padding(14.dp),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically,
                 ) {
-                    Row(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .padding(14.dp),
-                        horizontalArrangement = Arrangement.SpaceBetween,
-                        verticalAlignment = Alignment.CenterVertically,
+                    Column(
+                        modifier = Modifier.weight(1f),
+                        verticalArrangement = Arrangement.spacedBy(3.dp),
                     ) {
-                        Column(
-                            modifier = Modifier.weight(1f),
-                            verticalArrangement = Arrangement.spacedBy(3.dp),
-                        ) {
-                            Text(piece.title, style = MaterialTheme.typography.titleMedium)
-                            val retailInt = piece.estimatedRetailUsd.toInt()
-                            val pieceSubtitle =
-                                "${piece.eraStartYear}-${piece.eraEndYear} · " +
-                                    "${piece.confidencePercent}% · $$retailInt"
-                            Text(
-                                text = pieceSubtitle,
-                                style = MaterialTheme.typography.bodyMedium.merge(
-                                    TextStyle(fontFeatureSettings = "tnum"),
-                                ),
-                                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            )
-                        }
-                        IconButton(
-                            onClick = {
-                                piecePendingPhoto = piece
-                                photoPicker.launch(
-                                    PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly),
-                                )
-                            },
-                            modifier = Modifier.heightIn(min = 48.dp),
-                        ) {
-                            Icon(
-                                Icons.Outlined.PhotoLibrary,
-                                contentDescription = stringResource(R.string.btn_attach_photo),
-                            )
-                        }
-                        IconButton(
-                            onClick = { piecePendingDelete = piece },
-                            modifier = Modifier.heightIn(min = 48.dp),
-                        ) {
-                            Icon(
-                                Icons.Outlined.DeleteOutline,
-                                contentDescription = stringResource(R.string.btn_delete_piece),
-                            )
-                        }
+                        Text(piece.title, style = MaterialTheme.typography.titleMedium)
+                        val retailInt = piece.estimatedRetailUsd.toInt()
+                        val pieceSubtitle =
+                            "${piece.eraStartYear}-${piece.eraEndYear} · " +
+                                "${piece.confidencePercent}% · $$retailInt"
+                        Text(
+                            text = pieceSubtitle,
+                            style = MaterialTheme.typography.bodyMedium.merge(
+                                TextStyle(fontFeatureSettings = "tnum"),
+                            ),
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
+                    IconButton(
+                        onClick = { onPickPhotoForPiece(piece) },
+                        modifier = Modifier.heightIn(min = 48.dp),
+                    ) {
+                        Icon(
+                            Icons.Outlined.PhotoLibrary,
+                            contentDescription = stringResource(R.string.btn_attach_photo),
+                        )
+                    }
+                    IconButton(
+                        onClick = { onRequestDeletePiece(piece) },
+                        modifier = Modifier.heightIn(min = 48.dp),
+                    ) {
+                        Icon(
+                            Icons.Outlined.DeleteOutline,
+                            contentDescription = stringResource(R.string.btn_delete_piece),
+                        )
                     }
                 }
             }
         }
     }
+}
 
-    if (state.showNewWalkthroughDialog) {
-        AlertDialog(
-            onDismissRequest = onDismissNewWalkthrough,
-            title = { Text(stringResource(R.string.dialog_walkthrough_title)) },
-            text = {
-                Column(
+@OptIn(ExperimentalComposeUiApi::class)
+@Composable
+private fun NewWalkthroughDialog(
+    name: String,
+    location: String,
+    onNameChange: (String) -> Unit,
+    onLocationChange: (String) -> Unit,
+    onConfirm: () -> Unit,
+    onDismiss: () -> Unit,
+) {
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        modifier = Modifier.semantics { testTagsAsResourceId = true },
+        title = { Text(stringResource(R.string.dialog_walkthrough_title)) },
+        text = {
+            Column(
+                modifier = Modifier
+                    .semantics { testTagsAsResourceId = true }
+                    .testTag("dialog_new_walkthrough"),
+                verticalArrangement = Arrangement.spacedBy(10.dp),
+            ) {
+                OutlinedTextField(
+                    value = name,
+                    onValueChange = onNameChange,
+                    label = { Text(stringResource(R.string.input_walkthrough_name_label)) },
+                    singleLine = true,
                     modifier = Modifier
-                        .semantics { testTagsAsResourceId = true }
-                        .testTag("dialog_new_walkthrough"),
-                    verticalArrangement = Arrangement.spacedBy(10.dp),
-                ) {
-                    OutlinedTextField(
-                        value = newWtName,
-                        onValueChange = { newWtName = it },
-                        label = { Text(stringResource(R.string.input_walkthrough_name_label)) },
-                        singleLine = true,
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .testTag("input_walkthrough_name"),
-                    )
-                    OutlinedTextField(
-                        value = newWtLocation,
-                        onValueChange = { newWtLocation = it },
-                        label = { Text(stringResource(R.string.input_walkthrough_location_label)) },
-                        singleLine = true,
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .testTag("input_walkthrough_location"),
-                    )
-                }
-            },
-            confirmButton = {
-                Button(
-                    onClick = {
-                        onCreateWalkthrough(newWtName, newWtLocation)
-                        newWtName = ""
-                        newWtLocation = ""
-                    },
+                        .fillMaxWidth()
+                        .testTag("input_walkthrough_name"),
+                )
+                OutlinedTextField(
+                    value = location,
+                    onValueChange = onLocationChange,
+                    label = { Text(stringResource(R.string.input_walkthrough_location_label)) },
+                    singleLine = true,
                     modifier = Modifier
-                        .heightIn(min = 48.dp)
-                        .testTag("btn_confirm_walkthrough"),
-                ) {
-                    Text(stringResource(R.string.btn_confirm))
-                }
-            },
-            dismissButton = {
-                TextButton(
-                    onClick = onDismissNewWalkthrough,
-                    modifier = Modifier.heightIn(min = 48.dp),
-                ) {
-                    Text(stringResource(R.string.btn_cancel))
-                }
-            },
-        )
-    }
+                        .fillMaxWidth()
+                        .testTag("input_walkthrough_location"),
+                )
+            }
+        },
+        confirmButton = {
+            Button(
+                onClick = onConfirm,
+                modifier = Modifier
+                    .semantics { testTagsAsResourceId = true }
+                    .heightIn(min = 48.dp)
+                    .testTag("btn_confirm_walkthrough"),
+            ) {
+                Text(stringResource(R.string.btn_confirm))
+            }
+        },
+        dismissButton = {
+            TextButton(
+                onClick = onDismiss,
+                modifier = Modifier
+                    .semantics { testTagsAsResourceId = true }
+                    .heightIn(min = 48.dp),
+            ) {
+                Text(stringResource(R.string.btn_cancel))
+            }
+        },
+    )
+}
 
-    val toDelete = piecePendingDelete
-    if (toDelete != null) {
-        AlertDialog(
-            onDismissRequest = { piecePendingDelete = null },
-            title = { Text(stringResource(R.string.dialog_delete_title)) },
-            text = {
-                Column(modifier = Modifier.semantics { testTagsAsResourceId = true }) {
-                    Text(stringResource(R.string.dialog_delete_body, toDelete.title))
-                }
-            },
-            confirmButton = {
-                Button(
-                    onClick = {
-                        onDeletePiece(toDelete.id)
-                        piecePendingDelete = null
-                    },
-                    modifier = Modifier.heightIn(min = 48.dp),
-                ) {
-                    Text(stringResource(R.string.btn_delete_confirm))
-                }
-            },
-            dismissButton = {
-                TextButton(
-                    onClick = { piecePendingDelete = null },
-                    modifier = Modifier.heightIn(min = 48.dp),
-                ) {
-                    Text(stringResource(R.string.btn_cancel))
-                }
-            },
-        )
-    }
+@OptIn(ExperimentalComposeUiApi::class)
+@Composable
+private fun DeletePieceDialog(
+    piece: FurniturePieceEntity,
+    onConfirm: () -> Unit,
+    onDismiss: () -> Unit,
+) {
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        modifier = Modifier.semantics { testTagsAsResourceId = true },
+        title = { Text(stringResource(R.string.dialog_delete_title)) },
+        text = {
+            Column(modifier = Modifier.semantics { testTagsAsResourceId = true }) {
+                Text(stringResource(R.string.dialog_delete_body, piece.title))
+            }
+        },
+        confirmButton = {
+            Button(
+                onClick = onConfirm,
+                modifier = Modifier
+                    .semantics { testTagsAsResourceId = true }
+                    .heightIn(min = 48.dp),
+            ) {
+                Text(stringResource(R.string.btn_delete_confirm))
+            }
+        },
+        dismissButton = {
+            TextButton(
+                onClick = onDismiss,
+                modifier = Modifier
+                    .semantics { testTagsAsResourceId = true }
+                    .heightIn(min = 48.dp),
+            ) {
+                Text(stringResource(R.string.btn_cancel))
+            }
+        },
+    )
 }
 
 @Composable
 private fun MetricBadge(
     label: String,
     value: String,
+    modifier: Modifier = Modifier,
 ) {
-    Column {
+    Column(modifier = modifier) {
         Text(
             text = label,
             style = MaterialTheme.typography.labelSmall,

@@ -1,0 +1,34 @@
+appId: com.northfield.mortiseid
+---
+- launchApp:
+    clearState: true
+- tapOn:
+    id: "nav_studio"
+- tapOn:
+    id: "btn_open_paywall"
+- assertVisible:
+    id: "sheet_paywall"
+- takeScreenshot: "03-paywall-sheet"
+- scrollUntilVisible:
+    element:
+      id: "btn_enable_pro_preview"
+    direction: DOWN
+- tapOn:
+    id: "btn_enable_pro_preview"
+- tapOn:
+    id: "input_ai_hint"
+- inputText: "Grand Rapids drawer stamp"
+- hideKeyboard
+- tapOn:
+    id: "btn_run_ai_inspect"
+- assertVisible:
+    id: "card_ai_result"
+- takeScreenshot: "03-ai-macro-result"
+- swipe:
+    start: "8%, 75%"
+    end: "8%, 25%"
+- tapOn:
+    id: "btn_generate_hang_tag"
+- assertVisible:
+    id: "card_hang_tag_preview"
+- takeScreenshot: "03-hang-tag-preview"

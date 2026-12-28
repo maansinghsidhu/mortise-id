@@ -357,7 +357,6 @@ fun EraTimelineFlipCard(
                 rotationY = rotation
                 cameraDistance = 12f * density
             }
-            .clickable(onClick = onToggleFlip)
             .testTag("card_era_flip"),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer),
         shape = MaterialTheme.shapes.large,
@@ -382,6 +381,9 @@ fun EraTimelineFlipCard(
                             TextStyle(fontFeatureSettings = "tnum"),
                         ),
                         color = MaterialTheme.colorScheme.onPrimaryContainer,
+                        modifier = Modifier
+                            .weight(1f)
+                            .padding(end = 8.dp),
                     )
                     Surface(
                         color = MaterialTheme.colorScheme.secondaryContainer,

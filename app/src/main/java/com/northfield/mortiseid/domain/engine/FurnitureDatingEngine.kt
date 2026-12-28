@@ -79,7 +79,8 @@ object FurnitureDatingEngine {
                     evidence.hardwareScrew == HardwareScrewType.MODERN_STAPLES_CAM
                 )
         ) {
-            flags += "Hand-cut joinery paired with post-1936 fasteners indicates later hardware replacement or reproduction."
+            flags += "Hand-cut joinery paired with post-1936 fasteners indicates " +
+                "later hardware replacement or reproduction."
         }
         if (evidence.dovetail == DovetailType.KNAPP_SCALLOP &&
             evidence.sawMark == SawMarkType.PIT_HAND_RECIPROCATING

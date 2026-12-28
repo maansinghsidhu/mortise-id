@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">MortiseID</string>
+    <string name="app_subtitle">Panduan Lapangan Konstruksi &amp; Kayu Antik</string>
+
+    <!-- Navigation -->
+    <string name="nav_inspect">Periksa</string>
+    <string name="nav_species">Spesies</string>
+    <string name="nav_estimate">Estimasi</string>
+    <string name="nav_studio">Studio</string>
+
+    <!-- Shortcuts -->
+    <string name="shortcut_date_joint_short">Tanggal Sambungan</string>
+    <string name="shortcut_date_joint_long">Perkirakan Usia Sambungan Laci</string>
+    <string name="shortcut_walkthrough_short">Peninjauan</string>
+    <string name="shortcut_walkthrough_long">Peninjauan Koleksi Baru</string>
+
+    <!-- Wizard Steps -->
+    <string name="wizard_step_joinery">1. Sambungan</string>
+    <string name="wizard_step_saw">2. Gergaji &amp; Veneer</string>
+    <string name="wizard_step_hardware">3. Perangkat Keras</string>
+    <string name="wizard_prev">Sebelumnya</string>
+    <string name="wizard_next">Langkah Berikutnya</string>
+    <string name="wizard_save_piece">Simpan ke Buku Besar Koleksi</string>
+
+    <!-- Canvas Comparator -->
+    <string name="canvas_comparator_title">Pembanding Penampang Sambungan</string>
+    <string name="joint_mode_hand">Potongan Tangan</string>
+    <string name="joint_mode_knapp">Pola Knapp</string>
+    <string name="joint_mode_machine">Router Mesin</string>
+    <string name="caliper_pitch_label">Kemiringan Ekor Kaliper: 1:%.1f</string>
+    <string name="caliper_kerf_label">Lebar Potongan Gergaji: %.1f mm</string>
+    <string name="era_flip_hint">Ketuk untuk membalik garis waktu era</string>
+    <string name="era_window_label">Era Perkiraan: %1$d-%2$d</string>
+    <string name="era_confidence_label">Keyakinan %1$d%%</string>
+    <string name="era_multiplier_label">Indeks Nilai Kolektor: %.2fx</string>
+    <string name="era_red_flags_header">Peringatan Keaslian</string>
+
+    <!-- Evidence Options -->
+    <string name="section_dovetail_type">Sambungan Sisi Laci</string>
+    <string name="section_saw_marks">Tanda Gergaji Papan Sekunder</string>
+    <string name="section_veneer_type">Veneer &amp; Substrat</string>
+    <string name="section_screw_type">Pengencang &amp; Sekrup</string>
+    <string name="section_pull_motif">Pegangan &amp; Motif Roda</string>
+    <string name="section_wood_species">Kayu Utama</string>
+
+    <string name="dovetail_hand_irregular">Potongan Tangan Tidak Beraturan</string>
+    <string name="dovetail_hand_fine">Potongan Tangan Halus</string>
+    <string name="dovetail_knapp">Pola Knapp &amp; Pasak</string>
+    <string name="dovetail_machine">Setengah Tersembunyi Mesin</string>
+    <string name="dovetail_dowel">Pasak Modern / Alur</string>
+
+    <string name="saw_pit">Gergaji Lubang / Bolak-balik</string>
+    <string name="saw_circular">Busur Gergaji Bundar Awal</string>
+    <string name="saw_band">Gergaji Pita Halus</string>
+    <string name="saw_planer">Serut Putar / Kayu Lapis</string>
+
+    <string name="veneer_solid">Kayu Solid (Tanpa Veneer)</string>
+    <string name="veneer_sawn">Veneer Potong Tebal</string>
+    <string name="veneer_rotary">Veneer Putar Tipis</string>
+    <string name="veneer_laminate">Laminasi / Papan Partikel</string>
+
+    <string name="screw_hand_filed">Slot Kikir Tangan Di Luar Tengah</string>
+    <string name="screw_gimlet">Slot Seragam Titik Gimlet</string>
+    <string name="screw_phillips">Phillips / Pozidriv Awal</string>
+    <string name="screw_modern">Staples Modern / Kunci Cam</string>
+
+    <string name="pull_bail_brass">Gagang Kuningan Cor Tangan</string>
+    <string name="pull_lignum_caster">Kayu Besi / Roda Kuningan</string>
+    <string name="pull_eastlake">Kuningan Tekan Eastlake</string>
+    <string name="pull_danish">Jati Ukir / Bakelit</string>
+    <string name="pull_modern">Seng Sikat Modern</string>
+
+    <string name="species_walnut">Kenari Hitam (Walnut)</string>
+    <string name="species_teak">Jati Burma</string>
+    <string name="species_tiger_oak">Ek Harimau</string>
+    <string name="species_mahogany">Mahoni</string>
+    <string name="species_cherry">Ceri Hitam</string>
+
+    <!-- Species Screen -->
+    <string name="species_deck_title">Dek Serat Kayu &amp; Patina</string>
+    <string name="species_deck_subtitle">Bandingkan pori-pori terbuka, garis jari-jari &amp; oksidasi UV</string>
+    <string name="species_aging_slider">Simulasi Usia Patina: %1$d thn</string>
+    <string name="species_pores_label">Ciri Pori-pori</string>
+    <string name="species_rays_label">Pola Garis Jari-jari</string>
+    <string name="species_patina_label">Tanda Oksidasi &amp; UV</string>
+    <string name="species_watchout_label">Perhatian Tiruan</string>
+    <string name="species_apply_btn">Terapkan Kayu ke Inspektur</string>
+
+    <!-- Estimate & Ledger Screen -->
+    <string name="estimate_title">Estimator Pemulihan &amp; Penjualan</string>
+    <string name="walkthrough_active_label">Peninjauan Aktif: %1$s</string>
+    <string name="btn_new_walkthrough">Peninjauan Baru</string>
+    <string name="label_ask_price">Harga Minta / Beli (USD)</string>
+    <string name="label_surface_area">Luas Permukaan: %.1f m²</string>
+    <string name="label_missing_pulls">Pegangan Hilang: %1$d</string>
+    <string name="label_condition_grade">Tingkat Kondisi</string>
+    <string name="label_finish_goal">Penyelesaian Konservasi</string>
+    <string name="cond_museum">Utuh Museum</string>
+    <string name="cond_light">Retak Buaya Ringan</string>
+    <string name="cond_veneer">Veneer Hilang / Goyang</string>
+    <string name="cond_heavy">Kupas &amp; Perbaikan Berat</string>
+    <string name="goal_conserve">Konservasi Shellac + Lilin</string>
+    <string name="goal_french">Pelitur Prancis</string>
+    <string name="goal_danish">Olesan Minyak Denmark</string>
+    <string name="goal_strip">Kupas Penuh + Pernis</string>
+    <string name="metric_stripper">Cairan Pengupas</string>
+    <string name="metric_shellac">Serpihan Shellac</string>
+    <string name="metric_veneer_patch">Tambalan Veneer</string>
+    <string name="metric_max_bid">Tawaran Maksimum Disarankan</string>
+    <string name="metric_est_retail">Perkiraan Harga Eceran</string>
+    <string name="metric_net_profit">Perkiraan Keuntungan Bersih</string>
+    <string name="metric_roi">Perkiraan ROI: %1$d%%</string>
+    <string name="btn_add_estimate_ledger">Simpan Estimasi ke Buku Besar</string>
+    <string name="ledger_title">Buku Besar Koleksi Barang</string>
+    <string name="ledger_empty_title">Belum ada barang tersimpan</string>
+    <string name="ledger_empty_body">Selesaikan inspeksi di Panduan Sambungan atau simpan estimasi di atas untuk membangun katalog offline Anda.</string>
+    <string name="btn_export_csv">Ekspor CSV</string>
+    <string name="btn_attach_photo">Foto</string>
+    <string name="btn_delete_piece">Hapus</string>
+
+    <!-- Studio / Pro / Sync / Settings -->
+    <string name="studio_title">Studio Konservator &amp; Sinkronisasi</string>
+    <string name="tier_free_badge">Edisi Offline Gratis</string>
+    <string name="tier_pro_badge">MortiseID Pro Aktif</string>
+    <string name="btn_upgrade_pro">Tingkatkan ke Pro</string>
+    <string name="ai_section_title">Inspektur Makro Gemini 2.5 Flash</string>
+    <string name="ai_section_subtitle">Analisis sisi laci, stensil pembuat &amp; perangkat kuningan</string>
+    <string name="ai_hint_label">Catatan Inspektur (stensil, dasar laci, bau)</string>
+    <string name="btn_pick_macro_photo">Pilih Foto Makro</string>
+    <string name="btn_run_ai_inspect">Analisis Sambungan &amp; Cap</string>
+    <string name="ai_pro_lock_hint">Pro membuka inspeksi makro Gemini 2.5 Flash &amp; label galeri</string>
+    <string name="hang_tag_title">Label Gantung Galeri &amp; PDF Asal-usul</string>
+    <string name="btn_generate_hang_tag">Buat Label Gantung Asal-usul</string>
+    <string name="booth_analytics_title">Ringkasan Perputaran Booth &amp; ROI</string>
+    <string name="booth_pieces_count">Barang Dikatalogkan: %1$d</string>
+    <string name="booth_total_profit">Proyeksi Margin Portofolio: $%.0f</string>
+    <string name="sync_section_title">Sinkronisasi Awan Koleksi (Opsional)</string>
+    <string name="btn_google_signin">Masuk dengan Google</string>
+    <string name="btn_cloud_sync">Sinkronkan Rekor Booth</string>
+    <string name="btn_sign_out">Keluar</string>
+    <string name="settings_title">Preferensi Bengkel</string>
+    <string name="setting_dynamic_color">Warna Dinamis Material You</string>
+    <string name="setting_pro_preview">Mode Pratinjau Pro (QA Offline)</string>
+    <string name="setting_privacy_policy">Kebijakan Privasi</string>
+
+    <!-- Dialogs & Paywall -->
+    <string name="dialog_save_piece_title">Simpan Barang Penilaian</string>
+    <string name="input_piece_title_label">Nama Barang (cth. Peti Kayu Kenari)</string>
+    <string name="dialog_walkthrough_title">Buat Peninjauan Koleksi</string>
+    <string name="input_walkthrough_name_label">Nama Koleksi atau Penjualan</string>
+    <string name="input_walkthrough_location_label">Kota atau Lokasi Booth</string>
+    <string name="btn_confirm">Simpan</string>
+    <string name="btn_cancel">Batal</string>
+    <string name="dialog_delete_title">Hapus Barang?</string>
+    <string name="dialog_delete_body">Hapus %1$s dari buku besar lokal Anda?</string>
+    <string name="btn_delete_confirm">Hapus</string>
+
+    <string name="paywall_title">Studio Dealer MortiseID Pro</string>
+    <string name="paywall_subtitle">Dibuat untuk pencari barang antik, booth pameran &amp; bengkel restorasi</string>
+    <string name="paywall_feature_ai">Analisis makro sambungan, kayu &amp; stensil pembuat Gemini 2.5 Flash</string>
+    <string name="paywall_feature_pdf">Lembar Label Gantung Galeri &amp; PDF Asal-usul yang dapat dicetak</string>
+    <string name="paywall_feature_sync">Sinkronisasi peninjauan awan Cloud Firestore multi-perangkat</string>
+    <string name="paywall_feature_roi">Pelacakan perputaran inventaris booth &amp; ROI periode</string>
+    <string name="plan_monthly_title">Tiket Dealer Bulanan</string>
+    <string name="plan_yearly_title">Tiket Studio Tahunan</string>
+    <string name="plan_lifetime_title">Buka Akses Meja Kerja Selamanya</string>
+    <string name="badge_best_value">Nilai Terbaik</string>
+    <string name="btn_subscribe_now">Lanjutkan dengan Google Play</string>
+    <string name="btn_restore_purchases">Pulihkan Pembelian</string>
+    <string name="btn_try_pro_preview">Aktifkan Pratinjau Pro (QA Offline)</string>
+    <string name="msg_piece_saved">Disimpan ke Buku Besar Koleksi</string>
+    <string name="msg_walkthrough_created">Peninjauan berhasil dibuat</string>
+    <string name="msg_tag_generated">Label Gantung Asal-usul Galeri siap</string>
+</resources>

@@ -1,0 +1,12 @@
+MortiseID é a oficina de campo definitiva para antiquários, garimpadores de espólios e conservadores de móveis. Em vez de adivinhar por fotos genéricas, MortiseID data móveis de madeira entre 1750 e 1980 usando indícios construtivos estruturais.
+
+RECURSOS GRATUITOS OFFLINE (SEM CONTA):
+• Assistente de Árvore de Encaixes: Combine geometria de caudas de andorinha, marcas de serra de fosso vs. circulares ou de fita, espessura de folha, parafusos limados à mão e rodízios para datar com precisão e evitar falsificações.
+• Comparador de Seções Transversais: Inspecione juntas artesanais, juntas de onda Knapp (1867-1900) e caudas industriais com controle deslizante de inclinação e linha do tempo interativa.
+• Baralho de Veios e Pátina: Compare nogueira negra, teca, carvalho tigre, mogno e cerejeira com simulador de envelhecimento UV e alertas de reprodução.
+• Estimador de Restauração: Calcule removedor, escamas de laca, remendos, puxadores faltantes, lance máximo e ROI offline, salvando peças no registro local com exportação CSV.
+
+ESTÚDIO MORTISEID PRO:
+• Inspetor Macro Gemini 2.5 Flash: Analise fotos detalhadas de gavetas, marcas de carimbos e ferragens de latón.
+• PDFs de Etiquetas de Galeria: Gere folhas de procedência com listas de verificação estrutural para feiras e antiquários.
+• Sincronização opcional na nuvem com Cloud Firestore e análises de portfólio de estande.

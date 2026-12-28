@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">MortiseID</string>
+    <string name="app_subtitle">Antique Joinery &amp; Wood Field Guide</string>
+
+    <!-- Navigation -->
+    <string name="nav_inspect">Inspect</string>
+    <string name="nav_species">Species</string>
+    <string name="nav_estimate">Estimate</string>
+    <string name="nav_studio">Studio</string>
+
+    <!-- Shortcuts -->
+    <string name="shortcut_date_joint_short">Date Joint</string>
+    <string name="shortcut_date_joint_long">Date a Drawer Joint</string>
+    <string name="shortcut_walkthrough_short">Walkthrough</string>
+    <string name="shortcut_walkthrough_long">New Estate Walkthrough</string>
+
+    <!-- Wizard Steps -->
+    <string name="wizard_step_joinery">1. Joinery</string>
+    <string name="wizard_step_saw">2. Saw &amp; Veneer</string>
+    <string name="wizard_step_hardware">3. Hardware</string>
+    <string name="wizard_prev">Previous</string>
+    <string name="wizard_next">Next Step</string>
+    <string name="wizard_save_piece">Save to Estate Ledger</string>
+
+    <!-- Canvas Comparator -->
+    <string name="canvas_comparator_title">Joinery Cross-Section Comparator</string>
+    <string name="joint_mode_hand">Hand-Cut</string>
+    <string name="joint_mode_knapp">Knapp Scallop</string>
+    <string name="joint_mode_machine">Machine Router</string>
+    <string name="caliper_pitch_label">Caliper Tail Pitch: 1:%.1f</string>
+    <string name="caliper_kerf_label">Saw Kerf Width: %.1f mm</string>
+    <string name="era_flip_hint">Tap to flip era timeline</string>
+    <string name="era_window_label">Attributed Era: %1$d-%2$d</string>
+    <string name="era_confidence_label">%1$d%% confidence</string>
+    <string name="era_multiplier_label">Collector Value Index: %.2fx</string>
+    <string name="era_red_flags_header">Provenance Alerts</string>
+
+    <!-- Evidence Options -->
+    <string name="section_dovetail_type">Drawer Side Joinery</string>
+    <string name="section_saw_marks">Secondary Board Saw Marks</string>
+    <string name="section_veneer_type">Veneer &amp; Substrate</string>
+    <string name="section_screw_type">Fasteners &amp; Screws</string>
+    <string name="section_pull_motif">Pulls &amp; Caster Motif</string>
+    <string name="section_wood_species">Primary Timber</string>
+
+    <string name="dovetail_hand_irregular">Hand-Cut Irregular</string>
+    <string name="dovetail_hand_fine">Hand-Cut Fine</string>
+    <string name="dovetail_knapp">Knapp Scallop &amp; Dowel</string>
+    <string name="dovetail_machine">Machine Half-Blind</string>
+    <string name="dovetail_dowel">Modern Dowel / Rabbet</string>
+
+    <string name="saw_pit">Pit / Reciprocating Saw</string>
+    <string name="saw_circular">Early Circular Arc</string>
+    <string name="saw_band">Fine Band Saw</string>
+    <string name="saw_planer">Rotary Planer / Plywood</string>
+
+    <string name="veneer_solid">Solid Wood (No Veneer)</string>
+    <string name="veneer_sawn">Thick Sawn Veneer</string>
+    <string name="veneer_rotary">Thin Rotary Veneer</string>
+    <string name="veneer_laminate">Laminate / Particleboard</string>
+
+    <string name="screw_hand_filed">Hand-Filed Off-Center Slot</string>
+    <string name="screw_gimlet">Gimlet-Point Uniform Slot</string>
+    <string name="screw_phillips">Early Phillips / Pozidriv</string>
+    <string name="screw_modern">Modern Staples / Cam Lock</string>
+
+    <string name="pull_bail_brass">Hand-Cast Bail Brass</string>
+    <string name="pull_lignum_caster">Lignum Vitae / Brass Caster</string>
+    <string name="pull_eastlake">Pressed Brass Eastlake</string>
+    <string name="pull_danish">Sculpted Teak / Bakelite</string>
+    <string name="pull_modern">Modern Brushed Zinc</string>
+
+    <string name="species_walnut">Black Walnut</string>
+    <string name="species_teak">Burmese Teak</string>
+    <string name="species_tiger_oak">Tiger Oak</string>
+    <string name="species_mahogany">Mahogany</string>
+    <string name="species_cherry">Black Cherry</string>
+
+    <!-- Species Screen -->
+    <string name="species_deck_title">Hardwood Grain &amp; Patina Deck</string>
+    <string name="species_deck_subtitle">Compare open pores, medullary rays &amp; UV oxidation</string>
+    <string name="species_aging_slider">Simulated Patina Age: %1$d yrs</string>
+    <string name="species_pores_label">Pore Signature</string>
+    <string name="species_rays_label">Medullary Ray Pattern</string>
+    <string name="species_patina_label">Oxidation &amp; UV Tell</string>
+    <string name="species_watchout_label">Reproduction Watchout</string>
+    <string name="species_apply_btn">Apply Timber to Inspector</string>
+
+    <!-- Estimate & Ledger Screen -->
+    <string name="estimate_title">Flip &amp; Restoration Estimator</string>
+    <string name="walkthrough_active_label">Active Walkthrough: %1$s</string>
+    <string name="btn_new_walkthrough">New Walkthrough</string>
+    <string name="label_ask_price">Ask / Buy Price (USD)</string>
+    <string name="label_surface_area">Surface Area: %.1f m²</string>
+    <string name="label_missing_pulls">Missing Pulls: %1$d</string>
+    <string name="label_condition_grade">Condition Grade</string>
+    <string name="label_finish_goal">Conservation Finish</string>
+    <string name="cond_museum">Museum Intact</string>
+    <string name="cond_light">Light Alligatoring</string>
+    <string name="cond_veneer">Veneer Loss / Wobble</string>
+    <string name="cond_heavy">Heavy Strip &amp; Repair</string>
+    <string name="goal_conserve">Conserve Shellac + Wax</string>
+    <string name="goal_french">French Polish</string>
+    <string name="goal_danish">Danish Oil Rub</string>
+    <string name="goal_strip">Full Strip + Lacquer</string>
+    <string name="metric_stripper">Stripper</string>
+    <string name="metric_shellac">Shellac Flakes</string>
+    <string name="metric_veneer_patch">Veneer Patch</string>
+    <string name="metric_max_bid">Max Recommended Bid</string>
+    <string name="metric_est_retail">Estimated Retail</string>
+    <string name="metric_net_profit">Projected Net Profit</string>
+    <string name="metric_roi">Estimated ROI: %1$d%%</string>
+    <string name="btn_add_estimate_ledger">Save Estimate to Ledger</string>
+    <string name="ledger_title">Estate Piece Ledger</string>
+    <string name="ledger_empty_title">No appraised pieces saved yet</string>
+    <string name="ledger_empty_body">Complete an inspection in the Joinery Wizard or save an estimate above to build your offline estate catalog.</string>
+    <string name="btn_export_csv">Export CSV</string>
+    <string name="btn_attach_photo">Photo</string>
+    <string name="btn_delete_piece">Delete</string>
+
+    <!-- Studio / Pro / Sync / Settings -->
+    <string name="studio_title">Conservator Studio &amp; Sync</string>
+    <string name="tier_free_badge">Free Offline Edition</string>
+    <string name="tier_pro_badge">MortiseID Pro Active</string>
+    <string name="btn_upgrade_pro">Upgrade to Pro</string>
+    <string name="ai_section_title">Gemini 2.5 Flash Macro Inspector</string>
+    <string name="ai_section_subtitle">Analyze drawer sides, maker stencils &amp; brass hardware</string>
+    <string name="ai_hint_label">Inspector Note (stencil, drawer bottom, smell)</string>
+    <string name="btn_pick_macro_photo">Pick Macro Photo</string>
+    <string name="btn_run_ai_inspect">Analyze Joint &amp; Stamp</string>
+    <string name="ai_pro_lock_hint">Pro unlocks Gemini 2.5 Flash macro inspection &amp; gallery hang-tags</string>
+    <string name="hang_tag_title">Gallery Hang-Tag &amp; Provenance PDF</string>
+    <string name="btn_generate_hang_tag">Generate Provenance Hang-Tag</string>
+    <string name="booth_analytics_title">Booth Turnover &amp; ROI Summary</string>
+    <string name="booth_pieces_count">Cataloged Pieces: %1$d</string>
+    <string name="booth_total_profit">Projected Portfolio Margin: $%.0f</string>
+    <string name="sync_section_title">Cloud Estate Sync (Optional)</string>
+    <string name="btn_google_signin">Sign In with Google</string>
+    <string name="btn_cloud_sync">Sync Booth Records</string>
+    <string name="btn_sign_out">Sign Out</string>
+    <string name="settings_title">Workshop Preferences</string>
+    <string name="setting_dynamic_color">Material You Dynamic Color</string>
+    <string name="setting_pro_preview">Pro Preview Mode (Offline QA)</string>
+    <string name="setting_privacy_policy">Privacy Policy</string>
+
+    <!-- Dialogs & Paywall -->
+    <string name="dialog_save_piece_title">Save Appraised Piece</string>
+    <string name="input_piece_title_label">Piece Name (e.g. Walnut Chest)</string>
+    <string name="dialog_walkthrough_title">Create Estate Walkthrough</string>
+    <string name="input_walkthrough_name_label">Estate or Sale Name</string>
+    <string name="input_walkthrough_location_label">City or Booth Location</string>
+    <string name="btn_confirm">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="dialog_delete_title">Remove Piece?</string>
+    <string name="dialog_delete_body">Remove %1$s from your local estate ledger?</string>
+    <string name="btn_delete_confirm">Remove</string>
+
+    <string name="paywall_title">MortiseID Pro Dealer Studio</string>
+    <string name="paywall_subtitle">Built for estate pickers, antique booths &amp; restoration shops</string>
+    <string name="paywall_feature_ai">Gemini 2.5 Flash macro joint, wood &amp; maker-stencil analyzer</string>
+    <string name="paywall_feature_pdf">Printable Gallery Hang-Tag &amp; Provenance PDF sheets</string>
+    <string name="paywall_feature_sync">Multi-device Cloud Firestore estate walkthrough sync</string>
+    <string name="paywall_feature_roi">Booth inventory turnover &amp; period ROI tracking</string>
+    <string name="plan_monthly_title">Monthly Dealer Pass</string>
+    <string name="plan_yearly_title">Annual Studio Pass</string>
+    <string name="plan_lifetime_title">Lifetime Bench Unlock</string>
+    <string name="badge_best_value">Best Value</string>
+    <string name="btn_subscribe_now">Continue with Google Play</string>
+    <string name="btn_restore_purchases">Restore Purchases</string>
+    <string name="btn_try_pro_preview">Enable Pro Preview (Offline QA)</string>
+    <string name="msg_piece_saved">Saved to Estate Ledger</string>
+    <string name="msg_walkthrough_created">Walkthrough created</string>
+    <string name="msg_tag_generated">Gallery Provenance Hang-Tag ready</string>
+</resources>

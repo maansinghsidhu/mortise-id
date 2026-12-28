@@ -1,0 +1,1 @@
+Versão inicial do MortiseID: Assistente offline de árvore de encaixes (1750-1980), comparador interativo de seções transversais, baralhos de pátina para 5 espécies, estimador de restauração, exportação CSV do registro e inspetor macro Pro Gemini 2.5 Flash com etiquetas de procedência em PDF.

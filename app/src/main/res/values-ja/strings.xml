@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">MortiseID</string>
+    <string name="app_subtitle">アンティーク joinery &amp; 木工フィールドガイド</string>
+
+    <!-- Navigation -->
+    <string name="nav_inspect">鑑定</string>
+    <string name="nav_species">木材</string>
+    <string name="nav_estimate">見積</string>
+    <string name="nav_studio">スタジオ</string>
+
+    <!-- Shortcuts -->
+    <string name="shortcut_date_joint_short">接合部を鑑定</string>
+    <string name="shortcut_date_joint_long">引き出しの接合部を鑑定する</string>
+    <string name="shortcut_walkthrough_short">巡回</string>
+    <string name="shortcut_walkthrough_long">新しい estate 巡回を開始</string>
+
+    <!-- Wizard Steps -->
+    <string name="wizard_step_joinery">1. 接合部</string>
+    <string name="wizard_step_saw">2. 鋸 &amp; 突板</string>
+    <string name="wizard_step_hardware">3. 金物</string>
+    <string name="wizard_prev">前へ</string>
+    <string name="wizard_next">次のステップ</string>
+    <string name="wizard_save_piece">Estate 台帳に保存</string>
+
+    <!-- Canvas Comparator -->
+    <string name="canvas_comparator_title">接合部断面コンパレーター</string>
+    <string name="joint_mode_hand">手加工</string>
+    <string name="joint_mode_knapp">ナップ・スキャロップ</string>
+    <string name="joint_mode_machine">機械ルーター</string>
+    <string name="caliper_pitch_label">ノギス・テールピッチ: 1:%.1f</string>
+    <string name="caliper_kerf_label">鋸目幅: %.1f mm</string>
+    <string name="era_flip_hint">タップして年代タイムラインを裏返す</string>
+    <string name="era_window_label">推定年代: %1$d-%2$d</string>
+    <string name="era_confidence_label">信頼度 %1$d%%</string>
+    <string name="era_multiplier_label">コレクター価値指数: %.2fx</string>
+    <string name="era_red_flags_header">真贋アラート</string>
+
+    <!-- Evidence Options -->
+    <string name="section_dovetail_type">引き出し側板の接合部</string>
+    <string name="section_saw_marks">裏板の鋸目</string>
+    <string name="section_veneer_type">突板 &amp; 基材</string>
+    <string name="section_screw_type">留め具 &amp; ビス</string>
+    <string name="section_pull_motif">取っ手 &amp; キャスターのモチーフ</string>
+    <string name="section_wood_species">主材</string>
+
+    <string name="dovetail_hand_irregular">手加工・不規則</string>
+    <string name="dovetail_hand_fine">手加工・緻密</string>
+    <string name="dovetail_knapp">ナップ・スキャロップ &amp; ダボ</string>
+    <string name="dovetail_machine">機械加工・半隠し</string>
+    <string name="dovetail_dowel">近代ダボ / 相欠き</string>
+
+    <string name="saw_pit">ピットソー / 往復鋸</string>
+    <string name="saw_circular">初期丸鋸（円弧）</string>
+    <string name="saw_band">精密切断帯鋸</string>
+    <string name="saw_planer">ロータリープレーナー / 合板</string>
+
+    <string name="veneer_solid">無垢材（突板なし）</string>
+    <string name="veneer_sawn">厚手製材突板</string>
+    <string name="veneer_rotary">薄手ロータリー突板</string>
+    <string name="veneer_laminate">ラミネート / パーティクルボード</string>
+
+    <string name="screw_hand_filed">手やすりがけ偏心スロット</string>
+    <string name="screw_gimlet">ギムレット先細均一スロット</string>
+    <string name="screw_phillips">初期フィリップス / ポジドライブ</string>
+    <string name="screw_modern">現代ステープル / カムロック</string>
+
+    <string name="pull_bail_brass">手鋳造ブラス・ベイル</string>
+    <string name="pull_lignum_caster">ユソウボク / ブラス・キャスター</string>
+    <string name="pull_eastlake">プレスブラス・イーストレイク</string>
+    <string name="pull_danish">彫刻チーク / ベークライト</string>
+    <string name="pull_modern">現代ブラッシュ仕上げ亜鉛</string>
+
+    <string name="species_walnut">ブラック・ウォールナット</string>
+    <string name="species_teak">ビルマチーク</string>
+    <string name="species_tiger_oak">タイガーオーク</string>
+    <string name="species_mahogany">マホガニー</string>
+    <string name="species_cherry">ブラックチェリー</string>
+
+    <!-- Species Screen -->
+    <string name="species_deck_title">広葉樹の木目 &amp; パティナ・デッキ</string>
+    <string name="species_deck_subtitle">導管、木表・木裏の放射組織 &amp; 紫外線酸化を比較</string>
+    <string name="species_aging_slider">シミュレートされた経年変化: %1$d 年</string>
+    <string name="species_pores_label">導管の特徴</string>
+    <string name="species_rays_label">放射組織パターン</string>
+    <string name="species_patina_label">酸化 &amp; 紫外線の手がかり</string>
+    <string name="species_watchout_label">リプロダクションの注意点</string>
+    <string name="species_apply_btn">木材を鑑定器に適用</string>
+
+    <!-- Estimate & Ledger Screen -->
+    <string name="estimate_title">フリップ &amp; 修復見積もり</string>
+    <string name="walkthrough_active_label">アクティブな巡回: %1$s</string>
+    <string name="btn_new_walkthrough">新規巡回を作成</string>
+    <string name="label_ask_price">希望小売 / 購入価格 (USD)</string>
+    <string name="label_surface_area">表面積: %.1f m²</string>
+    <string name="label_missing_pulls">欠損している取っ手: %1$d</string>
+    <string name="label_condition_grade">コンディション・グレード</string>
+    <string name="label_finish_goal">修復仕上げ</string>
+    <string name="cond_museum">ミュージアム級・無傷</string>
+    <string name="cond_light">軽度のひび割れ（アリゲーター）</string>
+    <string name="cond_veneer">突板の剥離 / ガタつき</string>
+    <string name="cond_heavy">重度の剥離・修復が必要</string>
+    <string name="goal_conserve">シェラック保存 + ワックス</string>
+    <string name="goal_french">フレンチポリッシュ（セラック艶出し）</string>
+    <string name="goal_danish">デニッシュオイル擦り込み</string>
+    <string name="goal_strip">全面剥離 + ラッカー</string>
+    <string name="metric_stripper">剥離剤</string>
+    <string name="metric_shellac">シェラックフレーク</string>
+    <string name="metric_veneer_patch">突板パッチ</string>
+    <string name="metric_max_bid">推奨最高入札額</string>
+    <string name="metric_est_retail">推定小売価格</string>
+    <string name="metric_net_profit">予想純利益</string>
+    <string name="metric_roi">推定 ROI: %1$d%%</string>
+    <string name="btn_add_estimate_ledger">見積もりを台帳に保存</string>
+    <string name="ledger_title">Estate 家具台帳</string>
+    <string name="ledger_empty_title">保存された鑑定品はまだありません</string>
+    <string name="ledger_empty_body">木工ウィザードで鑑定を完了するか、上記で見積もりを保存して、オフラインのestateカタログを構築してください。</string>
+    <string name="btn_export_csv">CSVエクスポート</string>
+    <string name="btn_attach_photo">写真</string>
+    <string name="btn_delete_piece">削除</string>
+
+    <!-- Studio / Pro / Sync / Settings -->
+    <string name="studio_title">コンサベーター・スタジオ &amp; 同期</string>
+    <string name="tier_free_badge">無料オフライン版</string>
+    <string name="tier_pro_badge">MortiseID Pro アクティブ</string>
+    <string name="btn_upgrade_pro">Proにアップグレード</string>
+    <string name="ai_section_title">Gemini 2.5 Flash マクロ鑑定士</string>
+    <string name="ai_section_subtitle">引き出し側板、製作者のステンシル &amp; 真鍮金具を分析</string>
+    <string name="ai_hint_label">鑑定メモ（ステンシル、引き出し底板、におい）</string>
+    <string name="btn_pick_macro_photo">マクロ写真を選択</string>
+    <string name="btn_run_ai_inspect">接合部 &amp; スタンプを分析</string>
+    <string name="ai_pro_lock_hint">ProでGemini 2.5 Flashマクロ鑑定 &amp; ギャラリーハングタグのロックを解除</string>
+    <string name="hang_tag_title">ギャラリーハングタグ &amp; 伝世証明PDF</string>
+    <string name="btn_generate_hang_tag">伝世証明ハングタグを生成</string>
+    <string name="booth_analytics_title">ブース回転率 &amp; ROIサマリー</string>
+    <string name="booth_pieces_count">カタログ登録品: %1$d</string>
+    <string name="booth_total_profit">予想ポートフォリオ利益: $%.0f</string>
+    <string name="sync_section_title">クラウド Estate 同期（オプション）</string>
+    <string name="btn_google_signin">Googleでサインイン</string>
+    <string name="btn_cloud_sync">ブース記録を同期</string>
+    <string name="btn_sign_out">サインアウト</string>
+    <string name="settings_title">工房の設定</string>
+    <string name="setting_dynamic_color">Material You ダイナミックカラー</string>
+    <string name="setting_pro_preview">Proプレビューモード (オフラインQA)</string>
+    <string name="setting_privacy_policy">プライバシーポリシー</string>
+
+    <!-- Dialogs & Paywall -->
+    <string name="dialog_save_piece_title">鑑定品を保存</string>
+    <string name="input_piece_title_label">家具の名称（例: ウォールナット製チェスト）</string>
+    <string name="dialog_walkthrough_title">Estate 巡回を作成</string>
+    <string name="input_walkthrough_name_label">Estate またはセールの名称</string>
+    <string name="input_walkthrough_location_label">都市またはブースの場所</string>
+    <string name="btn_confirm">保存</string>
+    <string name="btn_cancel">キャンセル</string>
+    <string name="dialog_delete_title">家具を削除しますか？</string>
+    <string name="dialog_delete_body">%1$s をローカルの Estate 台帳から削除しますか？</string>
+    <string name="btn_delete_confirm">削除</string>
+
+    <string name="paywall_title">MortiseID Pro ディーラースタジオ</string>
+    <string name="paywall_subtitle">エステート・ピッカー、アンティークブース &amp; 修復工房向けに設計</string>
+    <string name="paywall_feature_ai">Gemini 2.5 Flash マクロ接合部、木材 &amp; 作者ステンシル分析</string>
+    <string name="paywall_feature_pdf">印刷可能なギャラリーハングタグ &amp; 伝世証明PDFシート</string>
+    <string name="paywall_feature_sync">マルチデバイス対応 Cloud Firestore エステート巡回同期</string>
+    <string name="paywall_feature_roi">ブース在庫の回転率 &amp; 期間別 ROI 追跡</string>
+    <string name="plan_monthly_title">月額ディーラーパス</string>
+    <string name="plan_yearly_title">年間スタジオパス</string>
+    <string name="plan_lifetime_title">永続ベンチアンロック</string>
+    <string name="badge_best_value">お得なベストバリュー</string>
+    <string name="btn_subscribe_now">Google Play で続ける</string>
+    <string name="btn_restore_purchases">購入を復元</string>
+    <string name="btn_try_pro_preview">Proプレビューを有効化 (オフラインQA)</string>
+    <string name="msg_piece_saved">Estate 台帳に保存されました</string>
+    <string name="msg_walkthrough_created">巡回が作成されました</string>
+    <string name="msg_tag_generated">ギャラリー伝世証明ハングタグの準備ができました</string>
+</resources>

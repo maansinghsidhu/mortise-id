@@ -1,0 +1,12 @@
+MortiseID ist die professionelle Werkstatt-App für Antiquitätenhändler, Nachlass-Aufkäufer und Möbelrestauratoren. Statt nach ungenauen Gesamtfotos zu raten, datiert MortiseID antike Holzmöbel von 1750 bis 1980 anhand strukturierter handwerklicher Merkmale.
+
+KOSTENLOSE OFFLINE-FUNKTIONEN (OHNE KONTO):
+• Mehrstufiger Verbindungs-Assistent: Kombinieren Sie Zinken-Geometrie, Gatter- vs. Kreissägespuren, massives vs. gemessertes Furnier, handgefeilte Schrauben und Griffmotive, um Epochen zu bestimmen und Kopien zu entlarven.
+• Interaktiver Schmiegen-Querschnitt-Vergleich: Untersuchen Sie handgeschnittene Zinken, Knapp-Muschelgelenke (1867–1900) und maschinelle Fräsungen mit Schmiegen-Regler und 3D-Epochenzeitlinie.
+• Holzfaser- &amp; Patina-Katalog: Vergleichen Sie Schwarznuss, Burma-Teak, Eiche, Mahagoni und Schwarzkirsche mit UV-Oxidationsmerkmalen.
+• Restaurierungs- &amp; Handels-Schätzer: Berechnen Sie Abbeizer, Schellack, Furnierbedarf, empfohlenes Maximalgebot und ROI offline, und speichern Sie Stücke im lokalen Nachlassbuch mit CSV-Export.
+
+MORTISEID PRO STUDIO:
+• Gemini 2.5 Flash Makro-Prüfer: Analysieren Sie Nahaufnahmen von Schubladenseiten und Stempeln.
+• Druckbare Galerie-Provenienzschilder (PDF): Generieren Sie aussagekräftige Objektschilder für den Stand.
+• Optionaler Cloud-Sync &amp; Messe-Umsatzanalysen.

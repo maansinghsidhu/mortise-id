@@ -1,0 +1,12 @@
+MortiseID est l'atelier de terrain de référence pour les antiquaires, chineurs de successions et restaurateurs de meubles. Plutôt que de deviner à partir de photos générales, MortiseID date les meubles en bois de 1750 à 1980 grâce à des indices de construction structurelle.
+
+FONCTIONNALITÉS HORS-LIGNE GRATUITES (SANS COMPTE) :
+• Assistant d'Assemblage Multi-Angles : Combinez queues d'aronde, traces de scie, épaisseur de placage, vis limées main et roulettes pour dater avec précision et repérer les copies.
+• Comparateur de Coupes Transversales : Inspectez queues faites main, joints à onde Knapp (1867-1900) et queues mécaniques avec curseur de pente de queue et frise interactive.
+• Jeu de Textures et Patines : Comparez noyer noir, teck, chêne tigré, acajou et cerisier avec simulateur de vieillissement UV et alertes de contrefaçon.
+• Estimateur de Restauration : Calculez décapant, gomme-laque, pièces de placage, poignées manquantes, enchère maximale et ROI hors-ligne, avec sauvegarde locale et export CSV.
+
+STUDIO MORTISEID PRO :
+• Inspecteur Macro Gemini 2.5 Flash : Analysez des photos rapprochées de tiroirs, pochoirs d'atelier et quincaillerie en laiton.
+• Fiches PDF de Provenance et Étiquettes de Galerie : Générez des étiquettes prêtes à l'impression pour vos salons.
+• Synchronisation Cloud Firestore optionnelle et analyse de rentabilité du stock.

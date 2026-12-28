@@ -1,0 +1,12 @@
+MortiseID è il laboratorio da campo progettato per antiquari, selezionatori di eredità e restauratori di mobili. Invece di tirare ad indovinare con foto generiche, MortiseID data i mobili in legno dal 1750 al 1980 utilizzando indizi strutturali di falegnameria.
+
+FUNZIONI OFFLINE GRATUITE (SENZA ACCOUNT):
+• Procedura guidata giunzioni multipiano: Combina la geometria delle code di rondine, segni di sega a telaio o circolare, spessori dei piallacci, viti limate a mano e maniglie per individuare l'epoca ed evitare falsi.
+• Comparatore sezioni giunzioni: Esamina code tagliate a mano, giunti Knapp (1867-1900) e fresature meccaniche con cursore di inclinazione in ottone e linea temporale interattiva.
+• Catalogo venature &amp; patina: Confronta noce americano, teak birmano, rovere tigrato, mogano e ciliegio con indicatori di ossidazione UV.
+• Stima restauro &amp; affari: Calcola sverniciatore, gommalacca, toppe in piallaccio, offerta massima e ROI offline, salvando i pezzi nel registro locale con esportazione CSV.
+
+MORTISEID PRO STUDIO:
+• Ispettore macro Gemini 2.5 Flash: Analizza foto ravvicinate di spondine e timbri maker.
+• Cartellini di provenienza stampabili (PDF): Genera fogli descrittivi con checklist strutturali per fiere e botteghe.
+• Sincronizzazione cloud e analisi di portafoglio opzionali.

@@ -1,0 +1,1 @@
+Primo rilascio di MortiseID: assistente giunzioni offline (1750-1980), comparatore sezioni, catalogo essenze, stima restauro, export CSV e ispettore macro Pro Gemini 2.5 Flash.

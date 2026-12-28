@@ -1,0 +1,1 @@
+Version initiale de MortiseID : Assistant d'assemblage hors-ligne (1750-1980), comparateur de coupes transversales, guide des patines (5 essences), estimateur de restauration, export CSV du registre et inspecteur macro Pro Gemini 2.5 Flash avec étiquettes de provenance en PDF.

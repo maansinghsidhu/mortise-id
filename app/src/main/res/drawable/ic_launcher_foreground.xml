@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Dovetail tail & brass caliper silhouette -->
+    <path
+        android:fillColor="#F7F2EB"
+        android:pathData="M28,30 L48,30 L43,78 L33,78 Z" />
+    <path
+        android:fillColor="#F7F2EB"
+        android:pathData="M60,30 L80,30 L75,78 L65,78 Z" />
+    <path
+        android:fillColor="#4E6E58"
+        android:pathData="M48,30 L60,30 L65,78 L43,78 Z" />
+    <path
+        android:fillColor="#DFC186"
+        android:pathData="M24,22 L84,22 L84,28 L24,28 Z" />
+</vector>

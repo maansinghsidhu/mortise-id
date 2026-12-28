@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">MortiseID</string>
+    <string name="app_subtitle">Guide de terrain de la menuiserie antique</string>
+
+    <!-- Navigation -->
+    <string name="nav_inspect">Inspecter</string>
+    <string name="nav_species">Essences</string>
+    <string name="nav_estimate">Estimer</string>
+    <string name="nav_studio">Studio</string>
+
+    <!-- Shortcuts -->
+    <string name="shortcut_date_joint_short">Dater Joint</string>
+    <string name="shortcut_date_joint_long">Dater un assemblage de tiroir</string>
+    <string name="shortcut_walkthrough_short">Visite</string>
+    <string name="shortcut_walkthrough_long">Nouvelle visite de succession</string>
+
+    <!-- Wizard Steps -->
+    <string name="wizard_step_joinery">1. Assemblage</string>
+    <string name="wizard_step_saw">2. Scie et placage</string>
+    <string name="wizard_step_hardware">3. Quincaillerie</string>
+    <string name="wizard_prev">Précédent</string>
+    <string name="wizard_next">Étape suivante</string>
+    <string name="wizard_save_piece">Enregistrer au registre</string>
+
+    <!-- Canvas Comparator -->
+    <string name="canvas_comparator_title">Comparateur de coupes transversales</string>
+    <string name="joint_mode_hand">Fait main</string>
+    <string name="joint_mode_knapp">Onde Knapp</string>
+    <string name="joint_mode_machine">Toupie mécanique</string>
+    <string name="caliper_pitch_label">Pente de queue : 1:%.1f</string>
+    <string name="caliper_kerf_label">Largeur de trait de scie : %.1f mm</string>
+    <string name="era_flip_hint">Appuyer pour retourner la frise chronologique</string>
+    <string name="era_window_label">Époque attribuée : %1$d-%2$d</string>
+    <string name="era_confidence_label">%1$d%% de confiance</string>
+    <string name="era_multiplier_label">Indice de valeur collectionneur : %.2fx</string>
+    <string name="era_red_flags_header">Alertes de provenance</string>
+
+    <!-- Evidence Options -->
+    <string name="section_dovetail_type">Assemblage latéral de tiroir</string>
+    <string name="section_saw_marks">Traces de scie sur plateau secondaire</string>
+    <string name="section_veneer_type">Placage et substrat</string>
+    <string name="section_screw_type">Vis et fixations</string>
+    <string name="section_pull_motif">Poignées et roulettes</string>
+    <string name="section_wood_species">Essence principale</string>
+
+    <string name="dovetail_hand_irregular">Fait main irrégulier</string>
+    <string name="dovetail_hand_fine">Fait main fin</string>
+    <string name="dovetail_knapp">Onde Knapp et cheville</string>
+    <string name="dovetail_machine">Queue d\'aronde aveugle mécanique</string>
+    <string name="dovetail_dowel">Cheville moderne / Feuillure</string>
+
+    <string name="saw_pit">Scie de fosse / alternative</string>
+    <string name="saw_circular">Arc circulaire ancien</string>
+    <string name="saw_band">Scie à ruban fine</string>
+    <string name="saw_planer">Dégauchisseuse rotative / Contreplaqué</string>
+
+    <string name="veneer_solid">Bois massif (sans placage)</string>
+    <string name="veneer_sawn">Placage scié épais</string>
+    <string name="veneer_rotary">Placage déroulé fin</string>
+    <string name="veneer_laminate">Stratifié / Panneau de particules</string>
+
+    <string name="screw_hand_filed">Fente décentrée limée à la main</string>
+    <string name="screw_gimlet">Fente uniforme pointe vilebrequin</string>
+    <string name="screw_phillips">Phillips ancien / Pozidriv</string>
+    <string name="screw_modern">Agrafes modernes / Vis d\'assemblage</string>
+
+    <string name="pull_bail_brass">Laiton de poignée coulé main</string>
+    <string name="pull_lignum_caster">Gaïac / Roulette en laiton</string>
+    <string name="pull_eastlake">Laiton embouti style Eastlake</string>
+    <string name="pull_danish">Teck sculpté / Bakélite</string>
+    <string name="pull_modern">Zinc brossé moderne</string>
+
+    <string name="species_walnut">Noyer noir</string>
+    <string name="species_teak">Teck de Birmanie</string>
+    <string name="species_tiger_oak">Chêne tigré</string>
+    <string name="species_mahogany">Acajou</string>
+    <string name="species_cherry">Cerisier noir</string>
+
+    <!-- Species Screen -->
+    <string name="species_deck_title">Jeu de textures et de patines</string>
+    <string name="species_deck_subtitle">Comparez pores ouverts, rayons médullaires et oxydation UV</string>
+    <string name="species_aging_slider">Âge de patine simulé : %1$d ans</string>
+    <string name="species_pores_label">Signature des pores</string>
+    <string name="species_rays_label">Motif des rayons médullaires</string>
+    <string name="species_patina_label">Oxydation et indices UV</string>
+    <string name="species_watchout_label">Alerte reproductions</string>
+    <string name="species_apply_btn">Appliquer le bois à l\'inspecteur</string>
+
+    <!-- Estimate & Ledger Screen -->
+    <string name="estimate_title">Estimateur de restauration</string>
+    <string name="walkthrough_active_label">Visite active : %1$s</string>
+    <string name="btn_new_walkthrough">Nouvelle visite</string>
+    <string name="label_ask_price">Prix demandé / Achat (USD)</string>
+    <string name="label_surface_area">Surface : %.1f m²</string>
+    <string name="label_missing_pulls">Poignées manquantes : %1$d</string>
+    <string name="label_condition_grade">État de conservation</string>
+    <string name="label_finish_goal">Finition de conservation</string>
+    <string name="cond_museum">Intact de musée</string>
+    <string name="cond_light">Craquelure légère</string>
+    <string name="cond_veneer">Perte de placage / Instable</string>
+    <string name="cond_heavy">Usure et réparation lourdes</string>
+    <string name="goal_conserve">Conserver gomme-laque + Cire</string>
+    <string name="goal_french">Vernis au tampon</string>
+    <string name="goal_danish">Huile danoise</string>
+    <string name="goal_strip">Décapage total + Vernis</string>
+    <string name="metric_stripper">Décapant</string>
+    <string name="metric_shellac">Écailles de gomme-laque</string>
+    <string name="metric_veneer_patch">Pièce de placage</string>
+    <string name="metric_max_bid">Enchère maximale recommandée</string>
+    <string name="metric_est_retail">Valeur de détail estimée</string>
+    <string name="metric_net_profit">Bénéfice net projeté</string>
+    <string name="metric_roi">ROI estimé : %1$d%%</string>
+    <string name="btn_add_estimate_ledger">Enregistrer l\'estimation au registre</string>
+    <string name="ledger_title">Registre des pièces de succession</string>
+    <string name="ledger_empty_title">Aucune pièce enregistrée</string>
+    <string name="ledger_empty_body">Effectuez une inspection dans l\'assistant ou enregistrez une estimation pour créer votre catalogue hors-ligne.</string>
+    <string name="btn_export_csv">Exporter en CSV</string>
+    <string name="btn_attach_photo">Photo</string>
+    <string name="btn_delete_piece">Supprimer</string>
+
+    <!-- Studio / Pro / Sync / Settings -->
+    <string name="studio_title">Studio du conservateur et synchronisation</string>
+    <string name="tier_free_badge">Édition gratuite hors-ligne</string>
+    <string name="tier_pro_badge">MortiseID Pro actif</string>
+    <string name="btn_upgrade_pro">Passer à Pro</string>
+    <string name="ai_section_title">Inspecteur macro Gemini 2.5 Flash</string>
+    <string name="ai_section_subtitle">Analysez tiroirs, pochoirs d\'atelier et quiconque en laiton</string>
+    <string name="ai_hint_label">Note d\'inspection (pochoir, fond, odeur)</string>
+    <string name="btn_pick_macro_photo">Choisir une macrophoto</string>
+    <string name="btn_run_ai_inspect">Analyser assemblage et poinçon</string>
+    <string name="ai_pro_lock_hint">Pro débloque l\'inspection macro et étiquettes de galerie</string>
+    <string name="hang_tag_title">Étiquette de galerie et PDF de provenance</string>
+    <string name="btn_generate_hang_tag">Générer l\'étiquette de provenance</string>
+    <string name="booth_analytics_title">Résumé de rotation et ROI du stand</string>
+    <string name="booth_pieces_count">Pièces cataloguées : %1$d</string>
+    <string name="booth_total_profit">Marge de portefeuille projetée : $%.0f</string>
+    <string name="sync_section_title">Synchronisation Cloud (Optionnel)</string>
+    <string name="btn_google_signin">Se connecter avec Google</string>
+    <string name="btn_cloud_sync">Synchroniser les registres</string>
+    <string name="btn_sign_out">Se déconnecter</string>
+    <string name="settings_title">Préférences de l\'atelier</string>
+    <string name="setting_dynamic_color">Couleur dynamique Material You</string>
+    <string name="setting_pro_preview">Mode aperçu Pro (QA hors-ligne)</string>
+    <string name="setting_privacy_policy">Politique de confidentialité</string>
+
+    <!-- Dialogs & Paywall -->
+    <string name="dialog_save_piece_title">Enregistrer la pièce évaluée</string>
+    <string name="input_piece_title_label">Nom de la pièce (ex. Commode en noyer)</string>
+    <string name="dialog_walkthrough_title">Créer une visite de succession</string>
+    <string name="input_walkthrough_name_label">Nom de la vente ou succession</string>
+    <string name="input_walkthrough_location_label">Ville ou emplacement du stand</string>
+    <string name="btn_confirm">Enregistrer</string>
+    <string name="btn_cancel">Annuler</string>
+    <string name="dialog_delete_title">Supprimer la pièce ?</string>
+    <string name="dialog_delete_body">Supprimer %1$s de votre registre local ?</string>
+    <string name="btn_delete_confirm">Supprimer</string>
+
+    <string name="paywall_title">Studio de brocanteur MortiseID Pro</string>
+    <string name="paywall_subtitle">Conçu pour les chineurs, brocantes et ateliers de restauration</string>
+    <string name="paywall_feature_ai">Analyseur Gemini 2.5 Flash de joints, bois et pochoirs</string>
+    <string name="paywall_feature_pdf">Feuilles d\'étiquettes de galerie et PDF de provenance</string>
+    <string name="paywall_feature_sync">Synchronisation multi-appareils Cloud Firestore</string>
+    <string name="paywall_feature_roi">Suivi de la rotation des stocks et du ROI</string>
+    <string name="plan_monthly_title">Pass mensuel brocanteur</string>
+    <string name="plan_yearly_title">Pass annuel studio</string>
+    <string name="plan_lifetime_title">Déblocage atelier à vie</string>
+    <string name="badge_best_value">Meilleure valeur</string>
+    <string name="btn_subscribe_now">Continuer avec Google Play</string>
+    <string name="btn_restore_purchases">Restaurer les achats</string>
+    <string name="btn_try_pro_preview">Activer l\'aperçu Pro (QA hors-ligne)</string>
+    <string name="msg_piece_saved">Enregistré dans le registre</string>
+    <string name="msg_walkthrough_created">Visite créée</string>
+    <string name="msg_tag_generated">Étiquette de provenance prête</string>
+</resources>

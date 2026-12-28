@@ -1,0 +1,12 @@
+MortiseID adalah bengkel penilaian lapangan yang dibangun untuk dealer antik, pencari barang estate, dan konservator furnitur. Daripada menebak dari foto ruangan secara umum, MortiseID menentukan usia furnitur kayu dari tahun 1750 hingga 1980 menggunakan petunjuk konstruksi struktural.
+
+FITUR OFFLINE GRATIS (TANPA AKUN DIPERLUKAN):
+• Wizard Pohon Sambungan Multi-Sudut: Gabungkan geometri ekor burung merpati laci, tanda gergaji pit vs. bundar vs. pita, ketebalan veneer potong vs. putar, sekrup kikir tangan vs. titik gimlet, dan motif gagang atau roda untuk menentukan era konstruksi dan melihat tanda peringatan tiruan.
+• Pembanding Penampang Kaliper Interaktif: Periksa ekor potongan tangan, sambungan pola Knapp (1867-1900), dan dovetail router mesin seragam dengan penggeser kemiringan kaliper kuningan langsung & garis waktu era kartu balik.
+• Dek Serat Kayu & Patina: Bandingkan Kenari Hitam Amerika, Jati Burma & Denmark, Ek Harimau, Mahoni, dan Ceri Hitam dengan tanda oksidasi UV dan peringatan tiruan.
+• Estimator Pemulihan & Penjualan: Hitung cairan pengupas, serpihan shellac, area tambalan veneer, pegangan hilang, tawaran maksimum yang disarankan, dan proyeksi ROI secara offline, lalu simpan barang ke Buku Besar Koleksi lokal dengan galeri pilihan foto & ekspor CSV.
+
+MORTISEID PRO STUDIO:
+• Inspektur Makro Gemini 2.5 Flash: Analisis foto close-up sisi laci, stensil pembuat di bawah kursi, dan perangkat kuningan.
+• PDF Label Gantung Galeri Dapat Dicetak: Buat lembar label asal-usul dengan daftar periksa bukti struktural untuk booth antik.
+• Sinkronisasi Awan Google Sign-In Opsional & Analisis Portofolio Booth.

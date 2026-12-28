@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">MortiseID</string>
+    <string name="app_subtitle">Guia de Campo de Marcenaria Antiga</string>
+
+    <!-- Navigation -->
+    <string name="nav_inspect">Inspecionar</string>
+    <string name="nav_species">Espécies</string>
+    <string name="nav_estimate">Estimar</string>
+    <string name="nav_studio">Estúdio</string>
+
+    <!-- Shortcuts -->
+    <string name="shortcut_date_joint_short">Datarr Junta</string>
+    <string name="shortcut_date_joint_long">Datarr Junta de Gaveta</string>
+    <string name="shortcut_walkthrough_short">Visita</string>
+    <string name="shortcut_walkthrough_long">Nova Visita ao Espólio</string>
+
+    <!-- Wizard Steps -->
+    <string name="wizard_step_joinery">1. Encaixe</string>
+    <string name="wizard_step_saw">2. Serra e Folha</string>
+    <string name="wizard_step_hardware">3. Ferragens</string>
+    <string name="wizard_prev">Anterior</string>
+    <string name="wizard_next">Próximo Passo</string>
+    <string name="wizard_save_piece">Salvar no Registro</string>
+
+    <!-- Canvas Comparator -->
+    <string name="canvas_comparator_title">Comparador de Seção Transversal</string>
+    <string name="joint_mode_hand">Feito à Mão</string>
+    <string name="joint_mode_knapp">Onda Knapp</string>
+    <string name="joint_mode_machine">Fresadora</string>
+    <string name="caliper_pitch_label">Inclinação da cauda: 1:%.1f</string>
+    <string name="caliper_kerf_label">Largura do corte: %.1f mm</string>
+    <string name="era_flip_hint">Toque para virar linha do tempo</string>
+    <string name="era_window_label">Época atribuída: %1$d-%2$d</string>
+    <string name="era_confidence_label">%1$d%% de confiança</string>
+    <string name="era_multiplier_label">Índice de valor de colecionador: %.2fx</string>
+    <string name="era_red_flags_header">Alertas de procedência</string>
+
+    <!-- Evidence Options -->
+    <string name="section_dovetail_type">Encaixe Lateral da Gaveta</string>
+    <string name="section_saw_marks">Marcas de Serra na tábua secundária</string>
+    <string name="section_veneer_type">Folha de Madeira e Substrato</string>
+    <string name="section_screw_type">Fixadores e Parafusos</string>
+    <string name="section_pull_motif">Puxadores e Rodízios</string>
+    <string name="section_wood_species">Madeira Principal</string>
+
+    <string name="dovetail_hand_irregular">Feito à mão irregular</string>
+    <string name="dovetail_hand_fine">Feito à mão fino</string>
+    <string name="dovetail_knapp">Onda Knapp e Cavilha</string>
+    <string name="dovetail_machine">Cauda de andorinha cega a máquina</string>
+    <string name="dovetail_dowel">Cavilha moderna / Rasgo</string>
+
+    <string name="saw_pit">Serra de fosso / Recíproca</string>
+    <string name="saw_circular">Arco circular antigo</string>
+    <string name="saw_band">Serra de fita fina</string>
+    <string name="saw_planer">Plainas rotativas / Compensado</string>
+
+    <string name="veneer_solid">Madeira maciça (sem folha)</string>
+    <string name="veneer_sawn">Folha serrada grossa</string>
+    <string name="veneer_rotary">Folha rotativa fina</string>
+    <string name="veneer_laminate">Laminado / MDP</string>
+
+    <string name="screw_hand_filed">Ranhura descentralizada limada à mão</string>
+    <string name="screw_gimlet">Ranhura uniforme ponta saca-bocado</string>
+    <string name="screw_phillips">Phillips antigo / Pozidriv</string>
+    <string name="screw_modern">Grampos modernos / Tambor de fixação</string>
+
+    <string name="pull_bail_brass">Latão de alça fundido à mão</string>
+    <string name="pull_lignum_caster">Lignum Vitae / Rodízio de latão</string>
+    <string name="pull_eastlake">Latão prensado estilo Eastlake</string>
+    <string name="pull_danish">Teca esculpida / Baquelite</string>
+    <string name="pull_modern">Zinco escovado moderno</string>
+
+    <string name="species_walnut">Nogueira Negra</string>
+    <string name="species_teak">Teca Birmanesa</string>
+    <string name="species_tiger_oak">Carvalho Tigre</string>
+    <string name="species_mahogany">Mogno</string>
+    <string name="species_cherry">Cerejeira Negra</string>
+
+    <!-- Species Screen -->
+    <string name="species_deck_title">Baralho de Veios e Pátina</string>
+    <string name="species_deck_subtitle">Compare poros abertos, raios medulares e oxidação UV</string>
+    <string name="species_aging_slider">Idade de pátina simulada: %1$d anos</string>
+    <string name="species_pores_label">Assinatura de poros</string>
+    <string name="species_rays_label">Padrão de raios medulares</string>
+    <string name="species_patina_label">Oxidação e indícios UV</string>
+    <string name="species_watchout_label">Aviso de reproduções</string>
+    <string name="species_apply_btn">Aplicar madeira ao inspetor</string>
+
+    <!-- Estimate & Ledger Screen -->
+    <string name="estimate_title">Estimador de Restauração</string>
+    <string name="walkthrough_active_label">Visita ativa: %1$s</string>
+    <string name="btn_new_walkthrough">Nova Visita</string>
+    <string name="label_ask_price">Preço pedido / Compra (USD)</string>
+    <string name="label_surface_area">Área de superfície: %.1f m²</string>
+    <string name="label_missing_pulls">Puxadores faltantes: %1$d</string>
+    <string name="label_condition_grade">Grau de conservação</string>
+    <string name="label_finish_goal">Acabamento de conservação</string>
+    <string name="cond_museum">Intacto de museu</string>
+    <string name="cond_light">Craquelado leve</string>
+    <string name="cond_veneer">Perda de folha / Bamboleante</string>
+    <string name="cond_heavy">Desgaste e reparo pesados</string>
+    <string name="goal_conserve">Conservar laca + Cera</string>
+    <string name="goal_french">Polimento Francês</string>
+    <string name="goal_danish">Óleo dinamarquês</string>
+    <string name="goal_strip">Remoção total + Laca</string>
+    <string name="metric_stripper">Removedor</string>
+    <string name="metric_shellac">Escamas de laca</string>
+    <string name="metric_veneer_patch">Remendo de folha</string>
+    <string name="metric_max_bid">Lance máximo recomendado</string>
+    <string name="metric_est_retail">Varejo estimado</string>
+    <string name="metric_net_profit">Lucro líquido projetado</string>
+    <string name="metric_roi">ROI estimado: %1$d%%</string>
+    <string name="btn_add_estimate_ledger">Salvar estimativa no registro</string>
+    <string name="ledger_title">Registro de Peças do Espólio</string>
+    <string name="ledger_empty_title">Nenhuma peça salva ainda</string>
+    <string name="ledger_empty_body">Conclua uma inspeção no assistente ou salve uma estimativa para criar seu catálogo offline.</string>
+    <string name="btn_export_csv">Exportar CSV</string>
+    <string name="btn_attach_photo">Foto</string>
+    <string name="btn_delete_piece">Excluir</string>
+
+    <!-- Studio / Pro / Sync / Settings -->
+    <string name="studio_title">Estúdio do Conservador e Sincronização</string>
+    <string name="tier_free_badge">Edição Gratuita Offline</string>
+    <string name="tier_pro_badge">MortiseID Pro Ativo</string>
+    <string name="btn_upgrade_pro">Atualizar para Pro</string>
+    <string name="ai_section_title">Inspetor Macro Gemini 2.5 Flash</string>
+    <string name="ai_section_subtitle">Analise laterais de gaveta, marcas de fabricante e ferragens</string>
+    <string name="ai_hint_label">Nota do inspetor (marca, fundo, odor)</string>
+    <string name="btn_pick_macro_photo">Escolher Macrofoto</string>
+    <string name="btn_run_ai_inspect">Analisar Encaixe e Selo</string>
+    <string name="ai_pro_lock_hint">O Pro desbloqueia inspeção macro e etiquetas de galeria</string>
+    <string name="hang_tag_title">Etiqueta de Galeria e PDF de Procedência</string>
+    <string name="btn_generate_hang_tag">Gerar Etiqueta de Procedência</string>
+    <string name="booth_analytics_title">Resumo de Rotatividade e ROI do Estande</string>
+    <string name="booth_pieces_count">Peças catalogadas: %1$d</string>
+    <string name="booth_total_profit">Margem de portfólio projetada: $%.0f</string>
+    <string name="sync_section_title">Sincronização em Nuvem (Opcional)</string>
+    <string name="btn_google_signin">Entrar com Google</string>
+    <string name="btn_cloud_sync">Sincronizar Registros</string>
+    <string name="btn_sign_out">Sair</string>
+    <string name="settings_title">Preferências da Oficina</string>
+    <string name="setting_dynamic_color">Cor Dinâmica Material You</string>
+    <string name="setting_pro_preview">Modo Pré-via Pro (QA Offline)</string>
+    <string name="setting_privacy_policy">Política de Privacidade</string>
+
+    <!-- Dialogs & Paywall -->
+    <string name="dialog_save_piece_title">Salvar Peça Avaliada</string>
+    <string name="input_piece_title_label">Nome da peça (ex: Cômoda de Nogueira)</string>
+    <string name="dialog_walkthrough_title">Criar Visita ao Espólio</string>
+    <string name="input_walkthrough_name_label">Nome da venda ou espólio</string>
+    <string name="input_walkthrough_location_label">Cidade ou local do estande</string>
+    <string name="btn_confirm">Salvar</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="dialog_delete_title">Remover Peça?</string>
+    <string name="dialog_delete_body">Remover %1$s do seu registro local?</string>
+    <string name="btn_delete_confirm">Remover</string>
+
+    <string name="paywall_title">Estudio de Antiquário MortiseID Pro</string>
+    <string name="paywall_subtitle">Feito para garimpadores, feiras de antiguidades e oficinas</string>
+    <string name="paywall_feature_ai">Analisador Gemini 2.5 Flash de juntas, madeira e marcas</string>
+    <string name="paywall_feature_pdf">Folhas de etiquetas de galeria e PDF de procedência</string>
+    <string name="paywall_feature_sync">Sincronização Cloud Firestore entre dispositivos</string>
+    <string name="paywall_feature_roi">Controle de rotatividade de inventário e ROI</string>
+    <string name="plan_monthly_title">Passe Mensal de Antiquário</string>
+    <string name="plan_yearly_title">Passe Anual de Estúdio</string>
+    <string name="plan_lifetime_title">Acesso Vitalício à Oficina</string>
+    <string name="badge_best_value">Melhor Valor</string>
+    <string name="btn_subscribe_now">Continuar com Google Play</string>
+    <string name="btn_restore_purchases">Restaurar Compras</string>
+    <string name="btn_try_pro_preview">Habilitar Pré-via Pro (QA Offline)</string>
+    <string name="msg_piece_saved">Salvo no Registro de Espólios</string>
+    <string name="msg_walkthrough_created">Visita criada</string>
+    <string name="msg_tag_generated">Etiqueta de procedência pronta</string>
+</resources>

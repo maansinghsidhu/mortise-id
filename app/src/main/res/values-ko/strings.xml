@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">MortiseID</string>
+    <string name="app_subtitle">앤티크 짜맞춤(Joinery) &amp; 목재 현장 가이드</string>
+
+    <!-- Navigation -->
+    <string name="nav_inspect">감정</string>
+    <string name="nav_species">목재</string>
+    <string name="nav_estimate">견적</string>
+    <string name="nav_studio">스튜디오</string>
+
+    <!-- Shortcuts -->
+    <string name="shortcut_date_joint_short">접합부 연대측정</string>
+    <string name="shortcut_date_joint_long">서랍 접합부 연대 감정하기</string>
+    <string name="shortcut_walkthrough_short">방문 순회</string>
+    <string name="shortcut_walkthrough_long">새 유산(Estate) 순회 시작</string>
+
+    <!-- Wizard Steps -->
+    <string name="wizard_step_joinery">1. 접합부</string>
+    <string name="wizard_step_saw">2. 톱 &amp; 베니어</string>
+    <string name="wizard_step_hardware">3. 하드웨어</string>
+    <string name="wizard_prev">이전</string>
+    <string name="wizard_next">다음 단계</string>
+    <string name="wizard_save_piece">유산 대장에 저장</string>
+
+    <!-- Canvas Comparator -->
+    <string name="canvas_comparator_title">접합부 단면 비교기</string>
+    <string name="joint_mode_hand">수공예 깎기</string>
+    <string name="joint_mode_knapp">냅 스캘럽(Knapp)</string>
+    <string name="joint_mode_machine">기계식 라우터</string>
+    <string name="caliper_pitch_label">캘리퍼 테일 피치: 1:%.1f</string>
+    <string name="caliper_kerf_label">톱니 폭: %.1f mm</string>
+    <string name="era_flip_hint">탭하여 연대 타임라인 뒤집기</string>
+    <string name="era_window_label">추정 연대: %1$d-%2$d</string>
+    <string name="era_confidence_label">신뢰도 %1$d%%</string>
+    <string name="era_multiplier_label">수집가 가치 지수: %.2fx</string>
+    <string name="era_red_flags_header">출처 및 진위 경고</string>
+
+    <!-- Evidence Options -->
+    <string name="section_dovetail_type">서랍 측면 접합부</string>
+    <string name="section_saw_marks">후면 판재 톱자국</string>
+    <string name="section_veneer_type">베니어 &amp; 기재</string>
+    <string name="section_screw_type">패스너 &amp; 나사못</string>
+    <string name="section_pull_motif">손잡이 &amp; 캐스터 모티브</string>
+    <string name="section_wood_species">주요 수종</string>
+
+    <string name="dovetail_hand_irregular">수공예 불규칙</string>
+    <string name="dovetail_hand_fine">수공예 정밀</string>
+    <string name="dovetail_knapp">냅 스캘럽 &amp; 다보</string>
+    <string name="dovetail_machine">기계식 반은촉(Half-Blind)</string>
+    <string name="dovetail_dowel">현대식 다보 / 랩</string>
+
+    <string name="saw_pit">제재소 / 왕복톱</string>
+    <string name="saw_circular">초기 원형톱 호</string>
+    <string name="saw_band">정밀 띠톱(Band Saw)</string>
+    <string name="saw_planer">로터리 대패 / 합판</string>
+
+    <string name="veneer_solid">원목 (베니어 없음)</string>
+    <string name="veneer_sawn">두꺼운 제재 베니어</string>
+    <string name="veneer_rotary">얇은 로터리 베니어</string>
+    <string name="veneer_laminate">라미네이트 / 파티클보드</string>
+
+    <string name="screw_hand_filed">수공 줄가공 편심 슬롯</string>
+    <string name="screw_gimlet">송곳끝 균일 슬롯</string>
+    <string name="screw_phillips">초기 십자(Phillips) / 포지드라이브</string>
+    <string name="screw_modern">현대식 스테이플 / 캠 락</string>
+
+    <string name="pull_bail_brass">수제 주조 황동 베일</string>
+    <string name="pull_lignum_caster">유구목 / 황동 캐스터</string>
+    <string name="pull_eastlake">프레스 황동 이스트레이크</string>
+    <string name="pull_danish">조각된 티크 / 베이클라이트</string>
+    <string name="pull_modern">현대식 브러시드 아연</string>
+
+    <string name="species_walnut">아메리칸 월넛</string>
+    <string name="species_teak">미얀마 티크</string>
+    <string name="species_tiger_oak">타이거 오크</string>
+    <string name="species_mahogany">마호가니</string>
+    <string name="species_cherry">블랙 체리</string>
+
+    <!-- Species Screen -->
+    <string name="species_deck_title">활엽수 나이테 &amp; 파티나 덱</string>
+    <string name="species_deck_subtitle">개방형 도관, 방사상 조직 &amp; 자외선 산화 비교</string>
+    <string name="species_aging_slider">시뮬레이션된 파티나 연수: %1$d년</string>
+    <string name="species_pores_label">도관(Pore) 특징</string>
+    <string name="species_rays_label">방사 조직 패턴</string>
+    <string name="species_patina_label">산화 &amp; 자외선 흔적</string>
+    <string name="species_watchout_label">복제품(모조품) 주의사항</string>
+    <string name="species_apply_btn">감정기에 목재 적용</string>
+
+    <!-- Estimate & Ledger Screen -->
+    <string name="estimate_title">리폼 &amp; 복원 견적기</string>
+    <string name="walkthrough_active_label">활성 순회: %1$s</string>
+    <string name="btn_new_walkthrough">새 순회 만들기</string>
+    <string name="label_ask_price">희망 호가 / 구매가 (USD)</string>
+    <string name="label_surface_area">표면적: %.1f m²</string>
+    <string name="label_missing_pulls">누락된 손잡이: %1$d개</string>
+    <string name="label_condition_grade">상태 등급</string>
+    <string name="label_finish_goal">보존 마감 목표</string>
+    <string name="cond_museum">박물관 소장급 원형</string>
+    <string name="cond_light">가벼운 거북등 균열(Alligatoring)</string>
+    <string name="cond_veneer">베니어 탈락 / 덜컹거림</string>
+    <string name="cond_heavy">심각한 박리 및 수리 필요</string>
+    <string name="goal_conserve">셸락 보존 + 왁스</string>
+    <string name="goal_french">프렌치 폴러시</string>
+    <string name="goal_danish">데니시 오일 문지름</string>
+    <string name="goal_strip">전체 박리 + 래커</string>
+    <string name="metric_stripper">박리제</string>
+    <string name="metric_shellac">셸락 플레이크</string>
+    <string name="metric_veneer_patch">베니어 패치</string>
+    <string name="metric_max_bid">권장 최대 입찰가</string>
+    <string name="metric_est_retail">추정 소매가</string>
+    <string name="metric_net_profit">예상 순이익</string>
+    <string name="metric_roi">추정 ROI: %1$d%%</string>
+    <string name="btn_add_estimate_ledger">견적을 대장에 저장</string>
+    <string name="ledger_title">유산 가구 대장</string>
+    <string name="ledger_empty_title">저장된 감정 가구가 없습니다</string>
+    <string name="ledger_empty_body">짜맞춤 마법사에서 감정을 완료하거나 위에서 견적을 저장하여 오프라인 유산 카탈로그를 구축하세요.</string>
+    <string name="btn_export_csv">CSV 내보내기</string>
+    <string name="btn_attach_photo">사진</string>
+    <string name="btn_delete_piece">삭제</string>
+
+    <!-- Studio / Pro / Sync / Settings -->
+    <string name="studio_title">보존가 스튜디오 &amp; 동기화</string>
+    <string name="tier_free_badge">무료 오프라인 에디션</string>
+    <string name="tier_pro_badge">MortiseID Pro 활성화됨</string>
+    <string name="btn_upgrade_pro">Pro로 업그레이드</string>
+    <string name="ai_section_title">Gemini 2.5 Flash 매크로 감정사</string>
+    <string name="ai_section_subtitle">서랍 측면, 제작자 스텐실 &amp; 황동 하드웨어 분석</string>
+    <string name="ai_hint_label">감정 메모 (스텐실, 서랍 밑판, 냄새)</string>
+    <string name="btn_pick_macro_photo">매크로 사진 선택</string>
+    <string name="btn_run_ai_inspect">접합부 &amp; 스탬프 분석</string>
+    <string name="ai_pro_lock_hint">Pro에서 Gemini 2.5 Flash 매크로 감정 및 갤러리 행택 잠금 해제</string>
+    <string name="hang_tag_title">갤러리 행택 &amp; 출처 증명 PDF</string>
+    <string name="btn_generate_hang_tag">출처 증명 행택 생성</string>
+    <string name="booth_analytics_title">부스 회전율 &amp; ROI 요약</string>
+    <string name="booth_pieces_count">카탈로그 등록 가구: %1$d개</string>
+    <string name="booth_total_profit">예상 포트폴리오 마진: $%.0f</string>
+    <string name="sync_section_title">클라우드 유산 동기화 (선택사항)</string>
+    <string name="btn_google_signin">Google로 로그인</string>
+    <string name="btn_cloud_sync">부스 기록 동기화</string>
+    <string name="btn_sign_out">로그아웃</string>
+    <string name="settings_title">공방 환경설정</string>
+    <string name="setting_dynamic_color">Material You 다이나믹 컬러</string>
+    <string name="setting_pro_preview">Pro 미리보기 모드 (오프라인 QA)</string>
+    <string name="setting_privacy_policy">개인정보 처리방침</string>
+
+    <!-- Dialogs & Paywall -->
+    <string name="dialog_save_piece_title">감정된 가구 저장</string>
+    <string name="input_piece_title_label">가구 이름 (예: 월넛 체스트)</string>
+    <string name="dialog_walkthrough_title">유산 순회 만들기</string>
+    <string name="input_walkthrough_name_label">유산 또는 세일 행사명</string>
+    <string name="input_walkthrough_location_label">도시 또는 부스 위치</string>
+    <string name="btn_confirm">저장</string>
+    <string name="btn_cancel">취소</string>
+    <string name="dialog_delete_title">가구를 삭제하시겠습니까?</string>
+    <string name="dialog_delete_body">%1$s을(를) 로컬 유산 대장에서 삭제하시겠습니까?</string>
+    <string name="btn_delete_confirm">삭제</string>
+
+    <string name="paywall_title">MortiseID Pro 딜러 스튜디오</string>
+    <string name="paywall_subtitle">에스테이트 피커, 앤티크 부스 &amp; 복원 공방을 위해 제작됨</string>
+    <string name="paywall_feature_ai">Gemini 2.5 Flash 매크로 접합부, 목재 &amp; 제작자 스텐실 분석</string>
+    <string name="paywall_feature_pdf">인쇄 가능한 갤러리 행택 &amp; 출처 증명 PDF 시트</string>
+    <string name="paywall_feature_sync">멀티 디바이스 Cloud Firestore 유산 순회 동기화</string>
+    <string name="paywall_feature_roi">부스 재고 회전율 &amp; 기간별 ROI 추적</string>
+    <string name="plan_monthly_title">월간 딜러 패스</string>
+    <string name="plan_yearly_title">연간 스튜디오 패스</string>
+    <string name="plan_lifetime_title">평생 벤치 잠금 해제</string>
+    <string name="badge_best_value">최고의 가치</string>
+    <string name="btn_subscribe_now">Google Play로 계속하기</string>
+    <string name="btn_restore_purchases">구매 복원</string>
+    <string name="btn_try_pro_preview">Pro 미리보기 활성화 (오프라인 QA)</string>
+    <string name="msg_piece_saved">유산 대장에 저장되었습니다</string>
+    <string name="msg_walkthrough_created">순회가 생성되었습니다</string>
+    <string name="msg_tag_generated">갤러리 출처 증명 행택 준비 완료</string>
+</resources>

@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">MortiseID</string>
+    <string name="app_subtitle">古董榫卯与木作鉴定指南</string>
+
+    <!-- Navigation -->
+    <string name="nav_inspect">鉴定</string>
+    <string name="nav_species">木材</string>
+    <string name="nav_estimate">估价</string>
+    <string name="nav_studio">工作室</string>
+
+    <!-- Shortcuts -->
+    <string name="shortcut_date_joint_short">榫卯年代鉴定</string>
+    <string name="shortcut_date_joint_long">鉴定抽屉榫卯年代</string>
+    <string name="shortcut_walkthrough_short">遗产巡查</string>
+    <string name="shortcut_walkthrough_long">开始新的遗产巡查</string>
+
+    <!-- Wizard Steps -->
+    <string name="wizard_step_joinery">1. 榫卯结构</string>
+    <string name="wizard_step_saw">2. 锯痕与单板</string>
+    <string name="wizard_step_hardware">3. 五金配件</string>
+    <string name="wizard_prev">上一步</string>
+    <string name="wizard_next">下一步</string>
+    <string name="wizard_save_piece">保存至遗产台账</string>
+
+    <!-- Canvas Comparator -->
+    <string name="canvas_comparator_title">榫卯截面比对器</string>
+    <string name="joint_mode_hand">手工锯切</string>
+    <string name="joint_mode_knapp">纳普扇贝榫</string>
+    <string name="joint_mode_machine">机器铣削</string>
+    <string name="caliper_pitch_label">卡尺尾榫斜度: 1:%.1f</string>
+    <string name="caliper_kerf_label">锯路宽度: %.1f mm</string>
+    <string name="era_flip_hint">点击翻转年代时间线</string>
+    <string name="era_window_label">推断年代: %1$d-%2$d</string>
+    <string name="era_confidence_label">置信度 %1$d%%</string>
+    <string name="era_multiplier_label">收藏家价值指数: %.2fx</string>
+    <string name="era_red_flags_header">防伪与年代警示</string>
+
+    <!-- Evidence Options -->
+    <string name="section_dovetail_type">抽屉侧板榫卯</string>
+    <string name="section_saw_marks">背板及次要板锯痕</string>
+    <string name="section_veneer_type">饰面单板与基材</string>
+    <string name="section_screw_type">紧固件与螺丝</string>
+    <string name="section_pull_motif">拉手与脚轮纹样</string>
+    <string name="section_wood_species">主要木材</string>
+
+    <string name="dovetail_hand_irregular">手工锯切（不规则）</string>
+    <string name="dovetail_hand_fine">手工锯切（精细）</string>
+    <string name="dovetail_knapp">纳普扇贝榫与圆木销</string>
+    <string name="dovetail_machine">机械半隐燕尾榫</string>
+    <string name="dovetail_dowel">现代圆木销 / 搭接榫</string>
+
+    <string name="saw_pit">坑锯 / 往复锯</string>
+    <string name="saw_circular">早期圆锯弧形痕</string>
+    <string name="saw_band">精密带锯痕</string>
+    <string name="saw_planer">旋转刨床 / 胶合板</string>
+
+    <string name="veneer_solid">实木（无单板）</string>
+    <string name="veneer_sawn">厚锯切单板</string>
+    <string name="veneer_rotary">薄旋切单板</string>
+    <string name="veneer_laminate">饰面压板 / 刨花板</string>
+
+    <string name="screw_hand_filed">手工锉制偏心槽螺丝</string>
+    <string name="screw_gimlet">锥尖均匀槽螺丝</string>
+    <string name="screw_phillips">早期十字 /  पोजidriv螺丝</string>
+    <string name="screw_modern">现代钉书钉 / 三合一锁扣</string>
+
+    <string name="pull_bail_brass">手工铸造黄铜拉环</string>
+    <string name="pull_lignum_caster">愈创木 / 黄铜脚轮</string>
+    <string name="pull_eastlake">压花黄铜东湖风格</string>
+    <string name="pull_danish">雕刻柚木 / 电木</string>
+    <string name="pull_modern">现代拉丝锌合金</string>
+
+    <string name="species_walnut">黑胡桃木</string>
+    <string name="species_teak">缅甸柚木</string>
+    <string name="species_tiger_oak">虎斑橡木</string>
+    <string name="species_mahogany">桃花心木</string>
+    <string name="species_cherry">黑樱桃木</string>
+
+    <!-- Species Screen -->
+    <string name="species_deck_title">硬木纹理与包浆图鉴</string>
+    <string name="species_deck_subtitle">比对开放式导管、木射线与紫外线氧化变化</string>
+    <string name="species_aging_slider">模拟包浆年份: %1$d年</string>
+    <string name="species_pores_label">导管特征</string>
+    <string name="species_rays_label">木射线图案</string>
+    <string name="species_patina_label">氧化与紫外线痕迹</string>
+    <string name="species_watchout_label">仿品防范提示</string>
+    <string name="species_apply_btn">将木材应用至鉴定器</string>
+
+    <!-- Estimate & Ledger Screen -->
+    <string name="estimate_title">翻新与淘货估价器</string>
+    <string name="walkthrough_active_label">当前巡查: %1$s</string>
+    <string name="btn_new_walkthrough">新建巡查</string>
+    <string name="label_ask_price">要价 / 买入价 (USD)</string>
+    <string name="label_surface_area">表面积: %.1f m²</string>
+    <string name="label_missing_pulls">缺失拉手: %1$d</string>
+    <string name="label_condition_grade">品相等级</string>
+    <string name="label_finish_goal">保护性涂饰方案</string>
+    <string name="cond_museum">博物馆级完好</string>
+    <string name="cond_light">轻微龟裂包浆</string>
+    <string name="cond_veneer">单板脱落 / 结构晃动</string>
+    <string name="cond_heavy">严重剥落与破损需要大修</string>
+    <string name="goal_conserve">虫胶保护 + 蜂蜡</string>
+    <string name="goal_french">法式抛光</string>
+    <string name="goal_danish">丹麦油擦拭</string>
+    <string name="goal_strip">全面打磨脱漆 + 漆面</string>
+    <string name="metric_stripper">脱漆剂</string>
+    <string name="metric_shellac">虫胶片</string>
+    <string name="metric_veneer_patch">单板修补料</string>
+    <string name="metric_max_bid">建议最高出价</string>
+    <string name="metric_est_retail">预估零售价</string>
+    <string name="metric_net_profit">预期净利润</string>
+    <string name="metric_roi">预估投资回报率: %1$d%%</string>
+    <string name="btn_add_estimate_ledger">将估价保存至台账</string>
+    <string name="ledger_title">遗产家具台账</string>
+    <string name="ledger_empty_title">暂无保存的鉴定位件</string>
+    <string name="ledger_empty_body">在榫卯向导中完成鉴定，或在上方保存估价，以建立您的离线遗产藏品目录。</string>
+    <string name="btn_export_csv">导出CSV</string>
+    <string name="btn_attach_photo">照片</string>
+    <string name="btn_delete_piece">删除</string>
+
+    <!-- Studio / Pro / Sync / Settings -->
+    <string name="studio_title">文保工作室与同步</string>
+    <string name="tier_free_badge">免费离线版</string>
+    <string name="tier_pro_badge">MortiseID Pro 已激活</string>
+    <string name="btn_upgrade_pro">升级至 Pro 版</string>
+    <string name="ai_section_title">Gemini 2.5 Flash 微距鉴赏家</string>
+    <string name="ai_section_subtitle">分析抽屉侧板、工匠 stencil 喷印与黄铜五金</string>
+    <string name="ai_hint_label">鉴定备注（ stencil 戳记、抽屉底板、气味特征）</string>
+    <string name="btn_pick_macro_photo">选择微距照片</string>
+    <string name="btn_run_ai_inspect">分析榫卯与戳记</string>
+    <string name="ai_pro_lock_hint">Pro 版解锁 Gemini 2.5 Flash 微距鉴定与展品挂签功能</string>
+    <string name="hang_tag_title">画廊展品挂签与流传有绪PDF</string>
+    <string name="btn_generate_hang_tag">生成流传证明挂签</string>
+    <string name="booth_analytics_title">展位周转率与投资回报汇总</string>
+    <string name="booth_pieces_count">已编目藏品: %1$d</string>
+    <string name="booth_total_profit">预计资产组合利润: $%.0f</string>
+    <string name="sync_section_title">云端遗产同步（可选）</string>
+    <string name="btn_google_signin">使用 Google 账号登录</string>
+    <string name="btn_cloud_sync">同步展位记录</string>
+    <string name="btn_sign_out">退出登录</string>
+    <string name="settings_title">工坊偏好设置</string>
+    <string name="setting_dynamic_color">Material You 动态色彩</string>
+    <string name="setting_pro_preview">Pro 预览模式 (离线QA)</string>
+    <string name="setting_privacy_policy">隐私政策</string>
+
+    <!-- Dialogs & Paywall -->
+    <string name="dialog_save_piece_title">保存鉴定位件</string>
+    <string name="input_piece_title_label">藏品名称（例：胡桃木五斗柜）</string>
+    <string name="dialog_walkthrough_title">创建遗产巡查</string>
+    <string name="input_walkthrough_name_label">遗产或拍卖会名称</string>
+    <string name="input_walkthrough_location_label">城市或展位地点</string>
+    <string name="btn_confirm">保存</string>
+    <string name="btn_cancel">取消</string>
+    <string name="dialog_delete_title">确认删除藏品？</string>
+    <string name="dialog_delete_body">是否从本地遗产台账中移除 %1$s？</string>
+    <string name="btn_delete_confirm">移除</string>
+
+    <string name="paywall_title">MortiseID Pro 经销商工作室</string>
+    <string name="paywall_subtitle">专为古董淘货人、展位摊主与文保修复工坊打造</string>
+    <string name="paywall_feature_ai">Gemini 2.5 Flash 微距榫卯、木材与工匠戳记分析</string>
+    <string name="paywall_feature_pdf">可打印的画廊展品挂签与流传有绪证明 PDF</string>
+    <string name="paywall_feature_sync">多设备 Cloud Firestore 遗产巡查数据云同步</string>
+    <string name="paywall_feature_roi">展位库存周转与周期投资回报追踪</string>
+    <string name="plan_monthly_title">月度经销商通行证</string>
+    <string name="plan_yearly_title">年度工作室通行证</string>
+    <string name="plan_lifetime_title">永久工坊解锁</string>
+    <string name="badge_best_value">超值首选</string>
+    <string name="btn_subscribe_now">通过 Google Play 继续</string>
+    <string name="btn_restore_purchases">恢复购买</string>
+    <string name="btn_try_pro_preview">启用 Pro 预览 (离线QA)</string>
+    <string name="msg_piece_saved">已保存至遗产台账</string>
+    <string name="msg_walkthrough_created">巡查已创建</string>
+    <string name="msg_tag_generated">画廊流传证明挂签已就绪</string>
+</resources>

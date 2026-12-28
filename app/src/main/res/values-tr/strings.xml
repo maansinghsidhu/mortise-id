@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_subtitle">Antika Ahşap ve Geçme Saha Rehberi</string>
+
+    <string name="nav_inspect">İncele</string>
+    <string name="nav_species">Ağaçlar</string>
+    <string name="nav_estimate">Hesapla</string>
+    <string name="nav_studio">Stüdyo</string>
+
+    <string name="shortcut_date_joint_short">Geçme Tarihle</string>
+    <string name="shortcut_date_joint_long">Çekmece Geçmesini Tarihle</string>
+    <string name="shortcut_walkthrough_short">Keşif Turu</string>
+    <string name="shortcut_walkthrough_long">Yeni Tereke Keşfi</string>
+
+    <string name="wizard_step_joinery">1. Geçme</string>
+    <string name="wizard_step_saw">2. Testere &amp; Kaplama</string>
+    <string name="wizard_step_hardware">3. Aksam</string>
+    <string name="wizard_prev">Önceki</string>
+    <string name="wizard_next">Sonraki Adım</string>
+    <string name="wizard_save_piece">Tereke Defterine Kaydet</string>
+
+    <string name="canvas_comparator_title">Geçme Kesit Karşılaştırıcısı</string>
+    <string name="joint_mode_hand">El Yapımı</string>
+    <string name="joint_mode_knapp">Knapp Oyuk</string>
+    <string name="joint_mode_machine">Makine Freze</string>
+    <string name="caliper_pitch_label">Kumpas Eğimi: 1:%.1f</string>
+    <string name="caliper_kerf_label">Testere İzi Genişliği: %.1f mm</string>
+    <string name="era_flip_hint">Dönem zaman çizelgesi için dokun</string>
+    <string name="era_window_label">Tahmini Dönem: %1$d-%2$d</string>
+    <string name="era_confidence_label">%%%1$d güven</string>
+    <string name="era_multiplier_label">Koleksiyon Değer Endeksi: %.2fx</string>
+    <string name="era_red_flags_header">Köken Uyarıları</string>
+
+    <string name="section_dovetail_type">Çekmece Yan Geçmesi</string>
+    <string name="section_saw_marks">İkincil Tahta Testere İzleri</string>
+    <string name="section_veneer_type">Kaplama &amp; Alt Tabaka</string>
+    <string name="section_screw_type">Vidalar &amp; Bağlantılar</string>
+    <string name="section_pull_motif">Kulp &amp; Tekerlek Motifi</string>
+    <string name="section_wood_species">Ana Ağaç Türü</string>
+
+    <string name="dovetail_hand_irregular">El Kesimi Düzensiz Kırlangıç</string>
+    <string name="dovetail_hand_fine">El Kesimi İnce Kırlangıç</string>
+    <string name="dovetail_knapp">Knapp Oyuk &amp; Kavela</string>
+    <string name="dovetail_machine">Makine Yarı Gizli Kırlangıç</string>
+    <string name="dovetail_dowel">Modern Kavela / Lamba</string>
+
+    <string name="saw_pit">El / Çerçeve Bıçkı</string>
+    <string name="saw_circular">Erken Daire Testere Kavisi</string>
+    <string name="saw_band">İnce Şerit Testere</string>
+    <string name="saw_planer">Döner Planya / Kontrplak</string>
+
+    <string name="veneer_solid">Masif Ahşap (Kaplamasız)</string>
+    <string name="veneer_sawn">Kalın Kesim Kaplama</string>
+    <string name="veneer_rotary">İnce Soyma Kaplama</string>
+    <string name="veneer_laminate">Laminat / Sunta</string>
+
+    <string name="screw_hand_filed">El Eğesi, Kaçık Yivli Vida</string>
+    <string name="screw_gimlet">Sivri Uçlu Düzgün Yiv</string>
+    <string name="screw_phillips">Erken Yıldız / Pozidriv</string>
+    <string name="screw_modern">Modern Zımba / Eksantrik</string>
+
+    <string name="pull_bail_brass">El Dökümü Pirinç Halka</string>
+    <string name="pull_lignum_caster">Pelesenk / Pirinç Tekerlek</string>
+    <string name="pull_eastlake">Baskı Pirinç Eastlake</string>
+    <string name="pull_danish">Oymalı Tik / Bakalit</string>
+    <string name="pull_modern">Modern Fırçalı Çinko</string>
+
+    <string name="species_walnut">Amerikan Cevizi</string>
+    <string name="species_teak">Burma Tiki</string>
+    <string name="species_tiger_oak">Hareli Meşe</string>
+    <string name="species_mahogany">Maun</string>
+    <string name="species_cherry">Siyah Kiraz</string>
+
+    <string name="species_deck_title">Sert Ağaç Doku &amp; Patina Kartları</string>
+    <string name="species_deck_subtitle">Açık gözenekleri, öz ışınlarını &amp; UV oksidasyonunu kıyasla</string>
+    <string name="species_aging_slider">Simüle Patina Yaşı: %1$d yıl</string>
+    <string name="species_pores_label">Gözenek İmzası</string>
+    <string name="species_rays_label">Öz Işını Deseni</string>
+    <string name="species_patina_label">Oksidasyon &amp; UV İpucu</string>
+    <string name="species_watchout_label">Sahte / Taklit Uyarısı</string>
+    <string name="species_apply_btn">Ağacı İncelemeye Uygula</string>
+
+    <string name="estimate_title">Alım &amp; Restorasyon Hesaplayıcısı</string>
+    <string name="walkthrough_active_label">Aktif Keşif: %1$s</string>
+    <string name="btn_new_walkthrough">Yeni Keşif</string>
+    <string name="label_ask_price">İstenen Fiyat (USD)</string>
+    <string name="label_surface_area">Yüzey Alanı: %.1f m²</string>
+    <string name="label_missing_pulls">Eksik Kulp: %1$d</string>
+    <string name="label_condition_grade">Kondisyon Derecesi</string>
+    <string name="label_finish_goal">Koruma Cilası</string>
+    <string name="cond_museum">Müze Kondisyonu</string>
+    <string name="cond_light">Hafif Çatlak Cila</string>
+    <string name="cond_veneer">Kaplama Kaybı / Gevşeme</string>
+    <string name="cond_heavy">Tam Söküm &amp; Onarım</string>
+    <string name="goal_conserve">Gomalak + Balmumu Koru</string>
+    <string name="goal_french">Gomalak El Cilası</string>
+    <string name="goal_danish">Danimarka Yağı</string>
+    <string name="goal_strip">Tam Söküm + Lake</string>
+    <string name="metric_stripper">Boya Sökücü</string>
+    <string name="metric_shellac">Gomalak Pulu</string>
+    <string name="metric_veneer_patch">Kaplama Yaması</string>
+    <string name="metric_max_bid">Önerilen Maks. Teklif</string>
+    <string name="metric_est_retail">Tahmini Satış</string>
+    <string name="metric_net_profit">Tahmini Net Kâr</string>
+    <string name="metric_roi">Tahmini ROI: %%%1$d</string>
+    <string name="btn_add_estimate_ledger">Tahmini Deftere Kaydet</string>
+    <string name="ledger_title">Tereke Parça Defteri</string>
+    <string name="ledger_empty_title">Henüz kayıtlı parça yok</string>
+    <string name="ledger_empty_body">Çevrimdışı antika kataloğu oluşturmak için Geçme Sihirbazını tamamlayın veya yukarıdan tahmin kaydedin.</string>
+    <string name="btn_export_csv">CSV Dışa Aktar</string>
+    <string name="btn_attach_photo">Fotoğraf</string>
+    <string name="btn_delete_piece">Sil</string>
+
+    <string name="studio_title">Konservatör Stüdyosu &amp; Eşitleme</string>
+    <string name="tier_free_badge">Ücretsiz Çevrimdışı Sürüm</string>
+    <string name="tier_pro_badge">MortiseID Pro Etkin</string>
+    <string name="btn_upgrade_pro">Pro\'ya Geç</string>
+    <string name="ai_section_title">Gemini 2.5 Flash Makro Denetçi</string>
+    <string name="ai_section_subtitle">Çekmece yanlarını, üretici damgalarını &amp; pirinç aksamı analiz et</string>
+    <string name="ai_hint_label">Denetçi Notu (damga, çekmece altı, koku)</string>
+    <string name="btn_pick_macro_photo">Makro Fotoğraf Seç</string>
+    <string name="btn_run_ai_inspect">Geçme &amp; Damga Analiz Et</string>
+    <string name="ai_pro_lock_hint">Pro, Gemini 2.5 Flash makro analizini ve galeri etiketlerini açar</string>
+    <string name="hang_tag_title">Galeri Etiketi &amp; Köken PDF\'i</string>
+    <string name="btn_generate_hang_tag">Köken Etiketi Oluştur</string>
+    <string name="booth_analytics_title">Stant Devir &amp; ROI Özeti</string>
+    <string name="booth_pieces_count">Kataloglanan Parça: %1$d</string>
+    <string name="booth_total_profit">Tahmini Portföy Marjı: $%.0f</string>
+    <string name="sync_section_title">Bulut Eşitleme (İsteğe Bağlı)</string>
+    <string name="btn_google_signin">Google ile Giriş Yap</string>
+    <string name="btn_cloud_sync">Stant Kayıtlarını Eşitle</string>
+    <string name="btn_sign_out">Çıkış Yap</string>
+    <string name="settings_title">Atölye Tercihleri</string>
+    <string name="setting_dynamic_color">Material You Dinamik Renk</string>
+    <string name="setting_pro_preview">Pro Önizleme Modu (Çevrimdışı QA)</string>
+    <string name="setting_privacy_policy">Gizlilik Politikası</string>
+
+    <string name="dialog_save_piece_title">Değerlenen Parçayı Kaydet</string>
+    <string name="input_piece_title_label">Parça Adı (örn. Ceviz Şifonyer)</string>
+    <string name="dialog_walkthrough_title">Tereke Keşfi Oluştur</string>
+    <string name="input_walkthrough_name_label">Tereke veya Pazar Adı</string>
+    <string name="input_walkthrough_location_label">Şehir veya Stant Konumu</string>
+    <string name="btn_confirm">Kaydet</string>
+    <string name="btn_cancel">İptal</string>
+    <string name="dialog_delete_title">Parça Kaldırılsın mı?</string>
+    <string name="dialog_delete_body">%1$s yerel tereke defterinden kaldırılsın mı?</string>
+    <string name="btn_delete_confirm">Kaldır</string>
+
+    <string name="paywall_title">MortiseID Pro Satıcı Stüdyosu</string>
+    <string name="paywall_subtitle">Antikacılar, tereke alıcıları ve restoratörler için</string>
+    <string name="paywall_feature_ai">Geçme, ahşap ve damga için Gemini 2.5 Flash makro analizi</string>
+    <string name="paywall_feature_pdf">Yazdırılabilir galeri etiketleri ve köken PDF sayfaları</string>
+    <string name="paywall_feature_sync">Çoklu cihaz Cloud Firestore tereke senkronizasyonu</string>
+    <string name="paywall_feature_roi">Stant stok devir hızı ve dönem ROI takibi</string>
+    <string name="plan_monthly_title">Aylık Satıcı Paketi</string>
+    <string name="plan_yearly_title">Yıllık Stüdyo Paketi</string>
+    <string name="plan_lifetime_title">Ömür Boyu Tezgah Kilidi</string>
+    <string name="badge_best_value">En Avantajlı</string>
+    <string name="btn_subscribe_now">Google Play ile Devam Et</string>
+    <string name="btn_restore_purchases">Satın Alımları Geri Yükle</string>
+    <string name="btn_try_pro_preview">Pro Önizlemeyi Aç (Çevrimdışı QA)</string>
+    <string name="msg_piece_saved">Tereke Defterine kaydedildi</string>
+    <string name="msg_walkthrough_created">Keşif oluşturuldu</string>
+    <string name="msg_tag_generated">Galeri Köken Etiketi hazır</string>
+</resources>

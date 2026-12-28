@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_subtitle">Feldführer für antike Holzverbindungen</string>
+
+    <string name="nav_inspect">Prüfen</string>
+    <string name="nav_species">Holzarten</string>
+    <string name="nav_estimate">Kalkulator</string>
+    <string name="nav_studio">Studio</string>
+
+    <string name="shortcut_date_joint_short">Zinken datieren</string>
+    <string name="shortcut_date_joint_long">Schubladenverbindung datieren</string>
+    <string name="shortcut_walkthrough_short">Begehung</string>
+    <string name="shortcut_walkthrough_long">Neue Nachlass-Begehung</string>
+
+    <string name="wizard_step_joinery">1. Verbindung</string>
+    <string name="wizard_step_saw">2. Säge &amp; Furnier</string>
+    <string name="wizard_step_hardware">3. Beschläge</string>
+    <string name="wizard_prev">Zurück</string>
+    <string name="wizard_next">Nächster Schritt</string>
+    <string name="wizard_save_piece">Im Nachlass-Buch speichern</string>
+
+    <string name="canvas_comparator_title">Querschnitts-Vergleicher für Zinken</string>
+    <string name="joint_mode_hand">Handgezinkt</string>
+    <string name="joint_mode_knapp">Knapp-Bogen</string>
+    <string name="joint_mode_machine">Maschinenfräsung</string>
+    <string name="caliper_pitch_label">Schwalbenschwanz-Steigung: 1:%.1f</string>
+    <string name="caliper_kerf_label">Sägeschnitt-Breite: %.1f mm</string>
+    <string name="era_flip_hint">Tippen für Epochen-Zeitstrahl</string>
+    <string name="era_window_label">Zugeordnete Epoche: %1$d-%2$d</string>
+    <string name="era_confidence_label">%1$d%% Konfidenz</string>
+    <string name="era_multiplier_label">Sammler-Wertindex: %.2fx</string>
+    <string name="era_red_flags_header">Provenienz-Hinweise</string>
+
+    <string name="section_dovetail_type">Schubladenseiten-Verbindung</string>
+    <string name="section_saw_marks">Sägespuren auf Sekundärholz</string>
+    <string name="section_veneer_type">Furnier &amp; Trägerplatte</string>
+    <string name="section_screw_type">Schrauben &amp; Befestigungen</string>
+    <string name="section_pull_motif">Griffe &amp; Rollenmotiv</string>
+    <string name="section_wood_species">Hauptholzart</string>
+
+    <string name="dovetail_hand_irregular">Handgezinkt unregelmäßig</string>
+    <string name="dovetail_hand_fine">Handgezinkt fein</string>
+    <string name="dovetail_knapp">Knapp-Bogen &amp; Dübel</string>
+    <string name="dovetail_machine">Maschinelle Halbverdeckt-Zinkung</string>
+    <string name="dovetail_dowel">Moderne Dübel- / Falzverbindung</string>
+
+    <string name="saw_pit">Gruben- / Rahmensäge</string>
+    <string name="saw_circular">Frühe Kreissäge-Bögen</string>
+    <string name="saw_band">Feine Bandsäge</string>
+    <string name="saw_planer">Rotationshobel / Sperrholz</string>
+
+    <string name="veneer_solid">Massivholz (ohne Furnier)</string>
+    <string name="veneer_sawn">Starkes Sägefurnier</string>
+    <string name="veneer_rotary">Dünnes Schälfurnier</string>
+    <string name="veneer_laminate">Laminat / Spanplatte</string>
+
+    <string name="screw_hand_filed">Handgefeilt, dezentrierter Schlitz</string>
+    <string name="screw_gimlet">Spitzgewinde, gleichmäßiger Schlitz</string>
+    <string name="screw_phillips">Früher Kreuzschlitz / Pozidriv</string>
+    <string name="screw_modern">Moderne Klammern / Exzenter</string>
+
+    <string name="pull_bail_brass">Handgegossener Messingbügel</string>
+    <string name="pull_lignum_caster">Pockholz- / Messingrolle</string>
+    <string name="pull_eastlake">Gepresstes Eastlake-Messing</string>
+    <string name="pull_danish">Geformtes Teak / Bakelit</string>
+    <string name="pull_modern">Modernes gebürstetes Zink</string>
+
+    <string name="species_walnut">Schwarznuss</string>
+    <string name="species_teak">Birma-Teak</string>
+    <string name="species_tiger_oak">Spiegel-Eiche</string>
+    <string name="species_mahogany">Mahagoni</string>
+    <string name="species_cherry">Schwarzkirsche</string>
+
+    <string name="species_deck_title">Hartholz-Maserung &amp; Patina-Karten</string>
+    <string name="species_deck_subtitle">Offene Poren, Markstrahlen &amp; UV-Oxidation vergleichen</string>
+    <string name="species_aging_slider">Simuliertes Patina-Alter: %1$d Jahre</string>
+    <string name="species_pores_label">Porenbild</string>
+    <string name="species_rays_label">Markstrahl-Muster</string>
+    <string name="species_patina_label">Oxidation &amp; UV-Merkmal</string>
+    <string name="species_watchout_label">Fälschungs-Warnhinweis</string>
+    <string name="species_apply_btn">Holzart in Prüfer übernehmen</string>
+
+    <string name="estimate_title">Ankauf- &amp; Restaurierungsrechner</string>
+    <string name="walkthrough_active_label">Aktive Begehung: %1$s</string>
+    <string name="btn_new_walkthrough">Neue Begehung</string>
+    <string name="label_ask_price">Angebotspreis (USD)</string>
+    <string name="label_surface_area">Oberfläche: %.1f m²</string>
+    <string name="label_missing_pulls">Fehlende Griffe: %1$d</string>
+    <string name="label_condition_grade">Erhaltungszustand</string>
+    <string name="label_finish_goal">Konservierungs-Finish</string>
+    <string name="cond_museum">Museal intakt</string>
+    <string name="cond_light">Leichtes Krakelée</string>
+    <string name="cond_veneer">Furnierschaden / Wackeln</string>
+    <string name="cond_heavy">Komplett-Abbeizen &amp; Reparatur</string>
+    <string name="goal_conserve">Schellack &amp; Wachs erhalten</string>
+    <string name="goal_french">Schellackpolitur</string>
+    <string name="goal_danish">Danish-Oil-Pflege</string>
+    <string name="goal_strip">Vollabbeizen + Lack</string>
+    <string name="metric_stripper">Abbeizer</string>
+    <string name="metric_shellac">Schellackflocken</string>
+    <string name="metric_veneer_patch">Furnierflicken</string>
+    <string name="metric_max_bid">Max. Kaufgebot</string>
+    <string name="metric_est_retail">Geschätzter Verkauf</string>
+    <string name="metric_net_profit">Prognostizierter Gewinn</string>
+    <string name="metric_roi">Geschätzter ROI: %1$d%%</string>
+    <string name="btn_add_estimate_ledger">Schätzung im Buch speichern</string>
+    <string name="ledger_title">Nachlass-Stückregister</string>
+    <string name="ledger_empty_title">Noch keine geschätzten Stücke</string>
+    <string name="ledger_empty_body">Schließen Sie eine Prüfung im Zinken-Assistenten ab oder speichern Sie oben eine Kalkulation.</string>
+    <string name="btn_export_csv">CSV exportieren</string>
+    <string name="btn_attach_photo">Foto</string>
+    <string name="btn_delete_piece">Löschen</string>
+
+    <string name="studio_title">Restaurator-Studio &amp; Sync</string>
+    <string name="tier_free_badge">Kostenlose Offline-Edition</string>
+    <string name="tier_pro_badge">MortiseID Pro aktiv</string>
+    <string name="btn_upgrade_pro">Auf Pro upgraden</string>
+    <string name="ai_section_title">Gemini 2.5 Flash Makro-Inspektor</string>
+    <string name="ai_section_subtitle">Schubladenseiten, Herstellerstempel &amp; Messingbeschläge analysieren</string>
+    <string name="ai_hint_label">Inspektionsnotiz (Stempel, Boden, Geruch)</string>
+    <string name="btn_pick_macro_photo">Makro-Foto wählen</string>
+    <string name="btn_run_ai_inspect">Verbindung &amp; Stempel prüfen</string>
+    <string name="ai_pro_lock_hint">Pro schaltet Gemini 2.5 Flash Makro-Analyse &amp; Galerie-Etiketten frei</string>
+    <string name="hang_tag_title">Galerie-Hängeetikett &amp; Provenienz-PDF</string>
+    <string name="btn_generate_hang_tag">Provenienz-Etikett erzeugen</string>
+    <string name="booth_analytics_title">Stand-Umschlag &amp; ROI-Überblick</string>
+    <string name="booth_pieces_count">Katalogisierte Stücke: %1$d</string>
+    <string name="booth_total_profit">Prognostizierte Portfolio-Marge: $%.0f</string>
+    <string name="sync_section_title">Cloud-Nachlass-Sync (Optional)</string>
+    <string name="btn_google_signin">Mit Google anmelden</string>
+    <string name="btn_cloud_sync">Stand-Daten synchronisieren</string>
+    <string name="btn_sign_out">Abmelden</string>
+    <string name="settings_title">Werkstatt-Einstellungen</string>
+    <string name="setting_dynamic_color">Material You Dynamische Farben</string>
+    <string name="setting_pro_preview">Pro-Vorschaumodus (Offline-QA)</string>
+    <string name="setting_privacy_policy">Datenschutzerklärung</string>
+
+    <string name="dialog_save_piece_title">Geschätztes Stück speichern</string>
+    <string name="input_piece_title_label">Bezeichnung (z. B. Nussbaum-Kommode)</string>
+    <string name="dialog_walkthrough_title">Nachlass-Begehung erstellen</string>
+    <string name="input_walkthrough_name_label">Name des Nachlasses oder Markts</string>
+    <string name="input_walkthrough_location_label">Stadt oder Stand-Ort</string>
+    <string name="btn_confirm">Speichern</string>
+    <string name="btn_cancel">Abbrechen</string>
+    <string name="dialog_delete_title">Stück entfernen?</string>
+    <string name="dialog_delete_body">%1$s aus dem lokalen Nachlass-Buch entfernen?</string>
+    <string name="btn_delete_confirm">Entfernen</string>
+
+    <string name="paywall_title">MortiseID Pro Händler-Studio</string>
+    <string name="paywall_subtitle">Entwickelt für Antiquitätenhändler, Nachlasskäufer &amp; Restauratoren</string>
+    <string name="paywall_feature_ai">Gemini 2.5 Flash Makro-Analyse für Zinken, Holz &amp; Stempel</string>
+    <string name="paywall_feature_pdf">Druckfertige Galerie-Hängeetiketten &amp; Provenienz-PDFs</string>
+    <string name="paywall_feature_sync">Geräteübergreifende Cloud-Firestore-Begehungssynchronisierung</string>
+    <string name="paywall_feature_roi">Stand-Bestandsumschlag &amp; Epochen-ROI-Auswertung</string>
+    <string name="plan_monthly_title">Monatlicher Händler-Pass</string>
+    <string name="plan_yearly_title">Jährlicher Studio-Pass</string>
+    <string name="plan_lifetime_title">Lebenslange Werkbank-Lizenz</string>
+    <string name="badge_best_value">Bestes Angebot</string>
+    <string name="btn_subscribe_now">Mit Google Play fortfahren</string>
+    <string name="btn_restore_purchases">Käufe wiederherstellen</string>
+    <string name="btn_try_pro_preview">Pro-Vorschau aktivieren (Offline-QA)</string>
+    <string name="msg_piece_saved">Im Nachlass-Buch gespeichert</string>
+    <string name="msg_walkthrough_created">Begehung erstellt</string>
+    <string name="msg_tag_generated">Galerie-Provenienzetikett bereit</string>
+</resources>

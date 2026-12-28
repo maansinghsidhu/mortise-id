@@ -1,0 +1,12 @@
+MortiseID is the field appraisal workshop built for antique dealers, estate sale pickers, and furniture conservators. Instead of guessing from generic whole-room photos, MortiseID dates wooden furniture from 1750 to 1980 using structural construction tells.
+
+FREE OFFLINE FEATURES (NO ACCOUNT REQUIRED):
+• Multi-Angle Joinery Tree Wizard: Combine drawer dovetail geometry, pit vs. circular vs. band saw marks, sawn vs. rotary veneer thickness, hand-filed vs. gimlet-point screws, and pull or caster motifs to pinpoint construction eras and spot reproduction red flags.
+• Interactive Caliper Cross-Section Comparator: Inspect hand-cut tails, Knapp scallop-and-dowel joints (1867–1900), and uniform machine router dovetails with a live brass caliper-pitch slider and flip-card era timeline.
+• Hardwood Grain & Patina Deck: Compare American Black Walnut, Burmese & Danish Teak, Quarter-Sawn Tiger Oak, Cuban/Honduran Mahogany, and Pennsylvania Black Cherry with UV oxidation tells and fake watchouts.
+• Restoration & Flip Estimator: Calculate stripper, shellac flakes, veneer patch area, missing pull hardware, max recommended bid, and projected ROI offline, then save pieces to your local Estate Ledger with Photo Picker galleries and CSV export.
+
+MORTISEID PRO STUDIO:
+• Gemini 2.5 Flash Macro Inspector: Analyze close-up photos of drawer sides, under-seat maker stencils, and brass hardware.
+• Printable Gallery Hang-Tag PDFs: Generate provenance tag sheets with structural proof checklists for antique booths.
+• Optional Google Sign-In Cloud Sync & Booth Portfolio Analytics across walkthroughs.

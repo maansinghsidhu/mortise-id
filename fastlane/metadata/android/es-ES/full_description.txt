@@ -1,0 +1,12 @@
+MortiseID es el taller de campo para tasadores de antigüedades, buscadores de herencias y conservadores de muebles. En lugar de adivinar con fotos generales, MortiseID fecha muebles de madera entre 1750 y 1980 mediante indicios de construcción estructural.
+
+FUNCIONES GRATUITAS OFFLINE (SIN CUENTA):
+• Asistente de Árbol de Ensamblajes: Combina geometría de colas de milano, marcas de sierra de foso vs. circulares o de cinta, espesor de chapa, tornillos limados a mano y motivos de ruedas para fechar con precisión.
+• Comparador de Secciones Transversales: Inspecciona juntas hechas a mano, juntas de onda Knapp (1867-1900) y colas de milano a máquina con un deslizador de inclinación de pinza y línea de tiempo interactiva.
+• Baraja de Vetas y Pátinas de Madera: Compara nogal negro, teca, roble atigrado, caoba y cerezo con simulador de oxidación UV y alertas de reproducciones.
+• Estimador de Restauración y Compra: Calcula decapante, escamas de laca, parches, tiradores faltantes, puja máxima recomendada y ROI offline, guardando piezas en un registro local con exportación CSV.
+
+ESTUDIO MORTISEID PRO:
+• Inspector Macro Gemini 2.5 Flash: Analiza fotos de laterales de cajones, plantillas de fabricantes y herrajes de latón.
+• PDFs de Etiquetas Colgantes para Galerías: Genera hojas con listas de pruebas estructurales para puestos y ferias.
+• Sincronización opcional en la nube con Cloud Firestore y análisis de rendimiento de inventario.

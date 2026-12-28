@@ -1,0 +1,1 @@
+Versión inicial de MortiseID: Asistente offline de árboles de ensamblajes (1750-1980), comparador de secciones transversales de calibres, baraja de pátinas de 5 especies, estimador de restauración y ganancia, exportación CSV del registro e inspector macro Pro Gemini 2.5 Flash con etiquetas colgantes en PDF.

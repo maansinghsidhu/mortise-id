@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">MortiseID</string>
+    <string name="app_subtitle">प्राचीन जोड़ और लकड़ी का फील्ड गाइड</string>
+
+    <!-- Navigation -->
+    <string name="nav_inspect">निरीक्षण</string>
+    <string name="nav_species">प्रजातियां</string>
+    <string name="nav_estimate">अनुमान</string>
+    <string name="nav_studio">स्टूडियो</string>
+
+    <!-- Shortcuts -->
+    <string name="shortcut_date_joint_short">जोड़ दिनांक</string>
+    <string name="shortcut_date_joint_long">ड्रावर जोड़ की तिथि निर्धारित करें</string>
+    <string name="shortcut_walkthrough_short">वॉकथ्रू</string>
+    <string name="shortcut_walkthrough_long">नया एस्टेट वॉकथ्रू</string>
+
+    <!-- Wizard Steps -->
+    <string name="wizard_step_joinery">1. जुड़ाई (Joinery)</string>
+    <string name="wizard_step_saw">2. आरी और लिबास (Saw &amp; Veneer)</string>
+    <string name="wizard_step_hardware">3. हार्डवेयर</string>
+    <string name="wizard_prev">पिछला</string>
+    <string name="wizard_next">अगला चरण</string>
+    <string name="wizard_save_piece">एस्टेट लेजर में सहेजें</string>
+
+    <!-- Canvas Comparator -->
+    <string name="canvas_comparator_title">जुड़ाई क्रॉस-सेक्शन तुलना</string>
+    <string name="joint_mode_hand">हाथ से कटा हुआ</string>
+    <string name="joint_mode_knapp">नैप स्कैलॉप (Knapp Scallop)</string>
+    <string name="joint_mode_machine">मशीन राउटर</string>
+    कैलिसर पूंछ पिच:<string name="caliper_pitch_label">कैलिपर्स टेल पिच: 1:%.1f</string>
+    <string name="caliper_kerf_label">आरी कट चौड़ाई: %.1f मिमी</string>
+    <string name="era_flip_hint">युग टाइमलाइन पलटने के लिए टैप करें</string>
+    <string name="era_window_label">निर्दिष्ट काल: %1$d-%2$d</string>
+    <string name="era_confidence_label">%1$d%% विश्वास</string>
+    <string name="era_multiplier_label">कलेक्टर मूल्य सूचकांक: %.2fx</string>
+    <string name="era_red_flags_header">उत्पत्ति चेतावनियां (Provenance Alerts)</string>
+
+    <!-- Evidence Options -->
+    <string name="section_dovetail_type">ड्रावर साइड जुड़ाई</string>
+    <string name="section_saw_marks">माध्यमिक बोर्ड आरी के निशान</string>
+    <string name="section_veneer_type">लिबास और सब्सट्रेट</string>
+    <string name="section_screw_type">फास्टनर और पेंच (Screws)</string>
+    <string name="section_pull_motif">पुल और कास्टर मोटिफ</string>
+    <string name="section_wood_species">प्राथमिक लकड़ी (Timber)</string>
+
+    <string name="dovetail_hand_irregular">हाथ से कटी अनियमित</string>
+    <string name="dovetail_hand_fine">हाथ से कटी बारीक</string>
+    <string name="dovetail_knapp">नैप स्कैलॉप और डोवेल</string>
+    <string name="dovetail_machine">मशीन हाफ-ब्लाइंड</string>
+    <string name="dovetail_dowel">आधुनिक डोवेल / रैबेट</string>
+
+    <string name="saw_pit">पिट / पारस्परिक आरी (Pit Saw)</string>
+    <string name="saw_circular">प्रारंभिक गोलाकार आरी चाप</string>
+    <string name="saw_band">फाइन बैंड सॉ</string>
+    <string name="saw_planer">रोटरी प्लानर / प्लाईवुड</string>
+
+    <string name="veneer_solid">ठोस लकड़ी (कोई लिबास नहीं)</string>
+    <string name="veneer_sawn">मोटा सावन लिबास</string>
+    <string name="veneer_rotary">पतला रोटरी लिबास</string>
+    <string name="veneer_laminate">लैमिनेट / पार्टिकलबोर्ड</string>
+
+    <string name="screw_hand_filed">हाथ से फ़ाइल किया हुआ ऑफ-सेंटर स्लॉट</string>
+    <string name="screw_gimlet">गिमलेट-पॉइंट एक समान स्लॉट</string>
+    <string name="screw_phillips">प्रारंभिक फिलिप्स / पॉजिड्रिव</string>
+    <string name="screw_modern">आधुनिक स्टेपल / कैम लॉक</string>
+
+    <string name="pull_bail_brass">हस्त-निर्मित पीतल का बेल (Bail Brass)</string>
+    <string name="pull_lignum_caster">लिग्नम विटाए / पीतल कास्टर</string>
+    <string name="pull_eastlake">प्रेसिड पीतल ईस्टलेक</string>
+    <string name="pull_danish">मूर्तिकृत टीक / बैकेलाइट</string>
+    <string name="pull_modern">आधुनिक ब्रश जस्ता (Zinc)</string>
+
+    <string name="species_walnut">ब्लैक अखरोट (Walnut)</string>
+    <string name="species_teak">बर्मी सागवान (Teak)</string>
+    <string name="species_tiger_oak">टाइगर ओक</string>
+    <string name="species_mahogany">महोगनी</string>
+    <string name="species_cherry">ब्लैक चेरी</string>
+
+    <!-- Species Screen -->
+    <string name="species_deck_title">हार्डवुड ग्रेन और पाटीना डेक</string>
+    <string name="species_deck_subtitle">खुले छिद्रों, मullary किरणों और यूवी ऑक्सीकरण की तुलना करें</string>
+    <string name="species_aging_slider">सिम्युलेटेड पाटीना आयु: %1$d वर्ष</string>
+    <string name="species_pores_label">पोर हस्ताक्षर</string>
+    <string name="species_rays_label">मेडुलरी रे पैटर्न</string>
+    <string name="species_patina_label">ऑक्सीकरण और यूवी संकेत</string>
+    <string name="species_watchout_label">प्रतिकृति (Reproduction) चेतावनी</string>
+    <string name="species_apply_btn">निरीक्षक पर लकड़ी लागू करें</string>
+
+    <!-- Estimate & Ledger Screen -->
+    <string name="estimate_title">फ्लिप और बहाली अनुमानक</string>
+    <string name="walkthrough_active_label">सक्रिय वॉकथ्रू: %1$s</string>
+    <string name="btn_new_walkthrough">नया वॉकथ्रू</string>
+    <string name="label_ask_price">पूछें / खरीदें मूल्य (USD)</string>
+    <string name="label_surface_area">सतह क्षेत्र: %.1f m²</string>
+    <string name="label_missing_pulls">गायब पुल: %1$d</string>
+    <string name="label_condition_grade">स्थिति ग्रेड</string>
+    <string name="label_finish_goal">संरक्षण फ़िनिश</string>
+    <string name="cond_museum">संग्रहालय बरकरार</string>
+    <string name="cond_light">हल्का क्रैकिंग (Alligatoring)</string>
+    <string name="cond_veneer">लिबास का नुकसान / ढीलापन</string>
+    <string name="cond_heavy">भारी स्ट्रिप और मरम्मत</string>
+    <string name="goal_conserve">शेलैक + मोम संरक्षित करें</string>
+    <string name="goal_french">फ्रेंच पॉलिश</string>
+    <string name="goal_danish">डैनिश ऑयल रब</string>
+    <string name="goal_strip">पूर्ण स्ट्रिप + लैकर</string>
+    <string name="metric_stripper">स्ट्रिपर</string>
+    <string name="metric_shellac">शेलैक फ्लेक्स</string>
+    <string name="metric_veneer_patch">लिबास पैच</string>
+    <string name="metric_max_bid">अधिकतम अनुशंसित बोली</string>
+    <string name="metric_est_retail">अनुमानित खुदरा मूल्य</string>
+    <string name="metric_net_profit">अनुमानित शुद्ध लाभ</string>
+    <string name="metric_roi">अनुमानित ROI: %1$d%%</string>
+    <string name="btn_add_estimate_ledger">लेजर में अनुमान सहेजें</string>
+    <string name="ledger_title">एस्टेट पीस लेजर</string>
+    <string name="ledger_empty_title">अभी तक कोई मूल्यांकित टुकड़ा सहेजा नहीं गया है</string>
+    <string name="ledger_empty_body">अपने ऑफ़लाइन एस्टेट कैटलॉग को बनाने के लिए जॉयनेरी विज़ार्ड में एक निरीक्षण पूरा करें या ऊपर एक अनुमान सहेजें।</string>
+    <string name="btn_export_csv">CSV निर्यात करें</string>
+    <string name="btn_attach_photo">तस्वीर</string>
+    <string name="btn_delete_piece">हटाएं</string>
+
+    <!-- Studio / Pro / Sync / Settings -->
+    <string name="studio_title">संरक्षक स्टूडियो और सिंक</string>
+    <string name="tier_free_badge">मुफ्त ऑफ़लाइन संस्करण</string>
+    <string name="tier_pro_badge">MortiseID Pro सक्रिय</string>
+    <string name="btn_upgrade_pro">प्रो में अपग्रेड करें</string>
+    <string name="ai_section_title">जेमिनी 2.5 फ्लैश मैक्रो इंस्पेक्टर</string>
+    <string name="ai_section_subtitle">ड्रावर साइड, निर्माता स्टेंसिल और पीतल के हार्डवेयर का विश्लेषण करें</string>
+    <string name="ai_hint_label">निरीक्षक नोट (स्टेंसिल, ड्रावर तल, गंध)</string>
+    <string name="btn_pick_macro_photo">मैक्रो फोटो चुनें</string>
+    <string name="btn_run_ai_inspect">जोड़ और स्टैम्प का विश्लेषण करें</string>
+    <string name="ai_pro_lock_hint">प्रो जेमिनी 2.5 फ्लैश मैक्रो निरीक्षण और गैलरी हैंग-टैग अनलॉक करता है</string>
+    <string name="hang_tag_title">गैलरी हैंग-टैग और प्रोవెनेन्स PDF</string>
+    <string name="btn_generate_hang_tag">उत्पत्ति हैंग-टैग जेनरेट करें</string>
+    <string name="booth_analytics_title">बूथ कारोबार और ROI सारांश</string>
+    <string name="booth_pieces_count">कैटaloged टुकड़े: %1$d</string>
+    <string name="booth_total_profit">अनुमानित पोर्टफोलियो मार्जिन: $%.0f</string>
+    <string name="sync_section_title">क्लाउड एस्टेट सिंक (वैकल्पिक)</string>
+    <string name="btn_google_signin">Google के साथ साइन इन करें</string>
+    <string name="btn_cloud_sync">बूथ रिकॉर्ड सिंक करें</string>
+    <string name="btn_sign_out">साइन आउट</string>
+    <string name="settings_title">कार्यशाला प्राथमिकताएं</string>
+    <string name="setting_dynamic_color">मटेरियल यू डायनेमिक कलर</string>
+    <string name="setting_pro_preview">प्रो पूर्वावलोकन मोड (ऑफ़लाइन QA)</string>
+    <string name="setting_privacy_policy">गोपनीयता नीति</string>
+
+    <!-- Dialogs & Paywall -->
+    <string name="dialog_save_piece_title">मूल्यांकित टुकड़ा सहेजें</string>
+    <string name="input_piece_title_label">टुकड़े का नाम (जैसे अखरोट की छाती)</string>
+    <string name="dialog_walkthrough_title">एस्टेट वॉकथ्रू बनाएं</string>
+    <string name="input_walkthrough_name_label">एस्टेट या बिक्री का नाम</string>
+    <string name="input_walkthrough_location_label">शहरा या बूथ स्थान</string>
+    <string name="btn_confirm">सहेजें</string>
+    <string name="btn_cancel">रद्द करें</string>
+    <string name="dialog_delete_title">टुकड़ा हटाएं?</string>
+    <string name="dialog_delete_body">%1$s को आपके स्थानीय एस्टेट लेजर से हटा दें?</string>
+    <string name="btn_delete_confirm">हटाएं</string>
+
+    <string name="paywall_title">MortiseID Pro डीलर स्टूडियो</string>
+    <string name="paywall_subtitle">एस्टेट पिकर्स, एंटीक बूथ और बहाली की दुकानों के लिए निर्मित</string>
+    <string name="paywall_feature_ai">जेमिनी 2.5 फ्लैश मैक्रो जोड़, लकड़ी और निर्माता-स्टेंसिल विश्लेषक</string>
+    <string name="paywall_feature_pdf">मुद्रित करने योग्य गैलरी हैंग-टैग और प्रोवेनेन्स PDF शीट</string>
+    <string name="paywall_feature_sync">मल्टी-डिवाइस क्लाउड Firestore एस्टेट वॉकथ्रू सिंक</string>
+    <string name="paywall_feature_roi">बूथ इन्वेंट्री टर्नओवर और अवधि ROI ट्रैकिंग</string>
+    <string name="plan_monthly_title">मासिक डीलर पास</string>
+    <string name="plan_yearly_title">वार्षिक स्टूडियो पास</string>
+    <string name="plan_lifetime_title">आजीवन बेंच अनलॉक</string>
+    <string name="badge_best_value">सर्वोत्तम मूल्य</string>
+    <string name="btn_subscribe_now">Google Play के साथ जारी रखें</string>
+    <string name="btn_restore_purchases">खरीदारी पुनर्स्थापित करें</string>
+    <string name="btn_try_pro_preview">प्रो पूर्वावलोकन सक्षम करें (ऑफ़लाइन QA)</string>
+    <string name="msg_piece_saved">एस्टेट लेजर में सहेजा गया</string>
+    <string name="msg_walkthrough_created">वॉकथ्रू बनाया गया</string>
+    <string name="msg_tag_generated">गैलरी प्रोवेनेन्स हैंग-टैग तैयार है</string>
+</resources>

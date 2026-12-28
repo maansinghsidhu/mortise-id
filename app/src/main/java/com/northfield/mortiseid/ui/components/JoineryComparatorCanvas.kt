@@ -382,6 +382,9 @@ fun EraTimelineFlipCard(
                             TextStyle(fontFeatureSettings = "tnum"),
                         ),
                         color = MaterialTheme.colorScheme.onPrimaryContainer,
+                        modifier = Modifier
+                            .weight(1f)
+                            .padding(end = 8.dp),
                     )
                     Surface(
                         color = MaterialTheme.colorScheme.secondaryContainer,

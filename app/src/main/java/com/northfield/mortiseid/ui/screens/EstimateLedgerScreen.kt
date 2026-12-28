@@ -37,7 +37,6 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -76,19 +75,19 @@ fun EstimateLedgerScreen(
     modifier: Modifier = Modifier,
 ) {
     var askText by rememberSaveable { mutableStateOf(state.restorationInputs.askPriceUsd.toInt().toString()) }
-    var piecePendingPhoto by remember { mutableStateOf<FurniturePieceEntity?>(null) }
-    var piecePendingDelete by remember { mutableStateOf<FurniturePieceEntity?>(null) }
+    var piecePendingPhotoId by rememberSaveable { mutableStateOf<String?>(null) }
+    var piecePendingDeleteId by rememberSaveable { mutableStateOf<String?>(null) }
     var newWtName by rememberSaveable { mutableStateOf("") }
     var newWtLocation by rememberSaveable { mutableStateOf("") }
 
     val photoPicker = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.PickVisualMedia(),
     ) { uri ->
-        val target = piecePendingPhoto
+        val target = piecePendingPhotoId?.let { id -> state.pieces.firstOrNull { it.id == id } }
         if (uri != null && target != null) {
             onAttachPhoto(target, uri)
         }
-        piecePendingPhoto = null
+        piecePendingPhotoId = null
     }
 
     val activeWalkthroughName = state.walkthroughs.firstOrNull {
@@ -216,15 +215,45 @@ fun EstimateLedgerScreen(
                 }
 
                 val est = state.restorationEstimate
-                Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                    MetricBadge(stringResource(R.string.metric_stripper), "${est.stripperLiters} L")
-                    MetricBadge(stringResource(R.string.metric_shellac), "${est.shellacGrams.toInt()} g")
-                    MetricBadge(stringResource(R.string.metric_veneer_patch), "${est.veneerPatchSqCm} cm²")
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                ) {
+                    MetricBadge(
+                        label = stringResource(R.string.metric_stripper),
+                        value = "${est.stripperLiters} L",
+                        modifier = Modifier.weight(1f),
+                    )
+                    MetricBadge(
+                        label = stringResource(R.string.metric_shellac),
+                        value = "${est.shellacGrams.toInt()} g",
+                        modifier = Modifier.weight(1f),
+                    )
+                    MetricBadge(
+                        label = stringResource(R.string.metric_veneer_patch),
+                        value = "${est.veneerPatchSqCm} cm²",
+                        modifier = Modifier.weight(1f),
+                    )
                 }
-                Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                    MetricBadge(stringResource(R.string.metric_max_bid), "$${est.recommendedMaxBidUsd.toInt()}")
-                    MetricBadge(stringResource(R.string.metric_est_retail), "$${est.estimatedRetailUsd.toInt()}")
-                    MetricBadge(stringResource(R.string.metric_net_profit), "$${est.projectedNetProfitUsd.toInt()}")
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                ) {
+                    MetricBadge(
+                        label = stringResource(R.string.metric_max_bid),
+                        value = "$${est.recommendedMaxBidUsd.toInt()}",
+                        modifier = Modifier.weight(1f),
+                    )
+                    MetricBadge(
+                        label = stringResource(R.string.metric_est_retail),
+                        value = "$${est.estimatedRetailUsd.toInt()}",
+                        modifier = Modifier.weight(1f),
+                    )
+                    MetricBadge(
+                        label = stringResource(R.string.metric_net_profit),
+                        value = "$${est.projectedNetProfitUsd.toInt()}",
+                        modifier = Modifier.weight(1f),
+                    )
                 }
                 Text(
                     text = stringResource(R.string.metric_roi, est.roiPercent),
@@ -317,7 +346,7 @@ fun EstimateLedgerScreen(
                         }
                         IconButton(
                             onClick = {
-                                piecePendingPhoto = piece
+                                piecePendingPhotoId = piece.id
                                 photoPicker.launch(
                                     PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly),
                                 )
@@ -330,7 +359,7 @@ fun EstimateLedgerScreen(
                             )
                         }
                         IconButton(
-                            onClick = { piecePendingDelete = piece },
+                            onClick = { piecePendingDeleteId = piece.id },
                             modifier = Modifier.heightIn(min = 48.dp),
                         ) {
                             Icon(
@@ -347,6 +376,7 @@ fun EstimateLedgerScreen(
     if (state.showNewWalkthroughDialog) {
         AlertDialog(
             onDismissRequest = onDismissNewWalkthrough,
+            modifier = Modifier.semantics { testTagsAsResourceId = true },
             title = { Text(stringResource(R.string.dialog_walkthrough_title)) },
             text = {
                 Column(
@@ -383,6 +413,7 @@ fun EstimateLedgerScreen(
                         newWtLocation = ""
                     },
                     modifier = Modifier
+                        .semantics { testTagsAsResourceId = true }
                         .heightIn(min = 48.dp)
                         .testTag("btn_confirm_walkthrough"),
                 ) {
@@ -392,7 +423,9 @@ fun EstimateLedgerScreen(
             dismissButton = {
                 TextButton(
                     onClick = onDismissNewWalkthrough,
-                    modifier = Modifier.heightIn(min = 48.dp),
+                    modifier = Modifier
+                        .semantics { testTagsAsResourceId = true }
+                        .heightIn(min = 48.dp),
                 ) {
                     Text(stringResource(R.string.btn_cancel))
                 }
@@ -400,10 +433,11 @@ fun EstimateLedgerScreen(
         )
     }
 
-    val toDelete = piecePendingDelete
+    val toDelete = piecePendingDeleteId?.let { id -> state.pieces.firstOrNull { it.id == id } }
     if (toDelete != null) {
         AlertDialog(
-            onDismissRequest = { piecePendingDelete = null },
+            onDismissRequest = { piecePendingDeleteId = null },
+            modifier = Modifier.semantics { testTagsAsResourceId = true },
             title = { Text(stringResource(R.string.dialog_delete_title)) },
             text = {
                 Column(modifier = Modifier.semantics { testTagsAsResourceId = true }) {
@@ -414,17 +448,21 @@ fun EstimateLedgerScreen(
                 Button(
                     onClick = {
                         onDeletePiece(toDelete.id)
-                        piecePendingDelete = null
+                        piecePendingDeleteId = null
                     },
-                    modifier = Modifier.heightIn(min = 48.dp),
+                    modifier = Modifier
+                        .semantics { testTagsAsResourceId = true }
+                        .heightIn(min = 48.dp),
                 ) {
                     Text(stringResource(R.string.btn_delete_confirm))
                 }
             },
             dismissButton = {
                 TextButton(
-                    onClick = { piecePendingDelete = null },
-                    modifier = Modifier.heightIn(min = 48.dp),
+                    onClick = { piecePendingDeleteId = null },
+                    modifier = Modifier
+                        .semantics { testTagsAsResourceId = true }
+                        .heightIn(min = 48.dp),
                 ) {
                     Text(stringResource(R.string.btn_cancel))
                 }
@@ -437,8 +475,9 @@ fun EstimateLedgerScreen(
 private fun MetricBadge(
     label: String,
     value: String,
+    modifier: Modifier = Modifier,
 ) {
-    Column {
+    Column(modifier = modifier) {
         Text(
             text = label,
             style = MaterialTheme.typography.labelSmall,

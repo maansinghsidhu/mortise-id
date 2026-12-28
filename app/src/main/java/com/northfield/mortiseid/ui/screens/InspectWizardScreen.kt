@@ -189,6 +189,7 @@ fun InspectWizardScreen(
     if (showSaveDialog) {
         AlertDialog(
             onDismissRequest = { showSaveDialog = false },
+            modifier = Modifier.semantics { testTagsAsResourceId = true },
             title = { Text(stringResource(R.string.dialog_save_piece_title)) },
             text = {
                 Column(
@@ -227,6 +228,7 @@ fun InspectWizardScreen(
                         showSaveDialog = false
                     },
                     modifier = Modifier
+                        .semantics { testTagsAsResourceId = true }
                         .heightIn(min = 48.dp)
                         .testTag("btn_confirm_save_piece"),
                 ) {
@@ -236,7 +238,9 @@ fun InspectWizardScreen(
             dismissButton = {
                 TextButton(
                     onClick = { showSaveDialog = false },
-                    modifier = Modifier.heightIn(min = 48.dp),
+                    modifier = Modifier
+                        .semantics { testTagsAsResourceId = true }
+                        .heightIn(min = 48.dp),
                 ) {
                     Text(stringResource(R.string.btn_cancel))
                 }

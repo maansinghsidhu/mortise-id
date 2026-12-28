@@ -54,6 +54,8 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import kotlinx.serialization.encodeToString
+import kotlinx.serialization.json.Json
 import java.io.File
 import java.util.UUID
 
@@ -108,16 +110,30 @@ class MortiseViewModel @JvmOverloads constructor(
         MortiseTab.entries.getOrElse(savedStateHandle.get<Int>(KEY_TAB) ?: 0) { MortiseTab.INSPECT },
     )
     private val wizardStepFlow = MutableStateFlow(savedStateHandle.get<Int>(KEY_STEP) ?: 0)
-    private val evidenceFlow = MutableStateFlow(InspectionEvidence())
-    private val flippedFlow = MutableStateFlow(false)
-    private val deckSpeciesFlow = MutableStateFlow(WoodSpeciesId.WALNUT)
-    private val patinaYearsFlow = MutableStateFlow(65)
-    private val restoInputsFlow = MutableStateFlow(RestorationInputs())
+    private val evidenceFlow = MutableStateFlow(
+        savedStateHandle.get<String>(KEY_EVIDENCE)?.let { raw ->
+            runCatching { Json.decodeFromString<InspectionEvidence>(raw) }.getOrNull()
+        } ?: InspectionEvidence(),
+    )
+    private val flippedFlow = MutableStateFlow(savedStateHandle.get<Boolean>(KEY_FLIPPED) ?: false)
+    private val deckSpeciesFlow = MutableStateFlow(
+        WoodSpeciesId.entries.getOrElse(savedStateHandle.get<Int>(KEY_DECK_SPECIES) ?: 0) {
+            WoodSpeciesId.WALNUT
+        },
+    )
+    private val patinaYearsFlow = MutableStateFlow(savedStateHandle.get<Int>(KEY_PATINA_YEARS) ?: 65)
+    private val restoInputsFlow = MutableStateFlow(
+        savedStateHandle.get<String>(KEY_RESTO)?.let { raw ->
+            runCatching { Json.decodeFromString<RestorationInputs>(raw) }.getOrNull()
+        } ?: RestorationInputs(),
+    )
     private val aiResultFlow = MutableStateFlow<AiMacroInspectionResult?>(null)
     private val aiRunningFlow = MutableStateFlow(false)
     private val hangTagFlow = MutableStateFlow<String?>(null)
-    private val paywallFlow = MutableStateFlow(false)
-    private val newWalkthroughDialogFlow = MutableStateFlow(false)
+    private val paywallFlow = MutableStateFlow(savedStateHandle.get<Boolean>(KEY_PAYWALL) ?: false)
+    private val newWalkthroughDialogFlow = MutableStateFlow(
+        savedStateHandle.get<Boolean>(KEY_WT_DIALOG) ?: false,
+    )
     private val snackbarFlow = MutableStateFlow<String?>(null)
 
     private val wizardGroupFlow = combine(
@@ -202,7 +218,9 @@ class MortiseViewModel @JvmOverloads constructor(
         initialValue = MortiseUiState(),
     )
 
-    private val _sharedPhotoUri = MutableStateFlow<Uri?>(null)
+    private val _sharedPhotoUri = MutableStateFlow(
+        savedStateHandle.get<String>(KEY_PHOTO_URI)?.let { Uri.parse(it) },
+    )
     val sharedPhotoUri: StateFlow<Uri?> = _sharedPhotoUri.asStateFlow()
 
     init {
@@ -243,58 +261,83 @@ class MortiseViewModel @JvmOverloads constructor(
     }
 
     fun updateDovetail(dovetail: DovetailType) {
-        evidenceFlow.value = evidenceFlow.value.copy(dovetail = dovetail)
+        val next = evidenceFlow.value.copy(dovetail = dovetail)
+        evidenceFlow.value = next
+        savedStateHandle[KEY_EVIDENCE] = Json.encodeToString(next)
     }
 
     fun updateSawMark(sawMark: SawMarkType) {
-        evidenceFlow.value = evidenceFlow.value.copy(sawMark = sawMark)
+        val next = evidenceFlow.value.copy(sawMark = sawMark)
+        evidenceFlow.value = next
+        savedStateHandle[KEY_EVIDENCE] = Json.encodeToString(next)
     }
 
     fun updateVeneer(veneer: VeneerType) {
-        evidenceFlow.value = evidenceFlow.value.copy(veneer = veneer)
+        val next = evidenceFlow.value.copy(veneer = veneer)
+        evidenceFlow.value = next
+        savedStateHandle[KEY_EVIDENCE] = Json.encodeToString(next)
     }
 
     fun updateHardwareScrew(screw: HardwareScrewType) {
-        evidenceFlow.value = evidenceFlow.value.copy(hardwareScrew = screw)
+        val next = evidenceFlow.value.copy(hardwareScrew = screw)
+        evidenceFlow.value = next
+        savedStateHandle[KEY_EVIDENCE] = Json.encodeToString(next)
     }
 
     fun updatePullMotif(motif: PullCasterMotif) {
-        evidenceFlow.value = evidenceFlow.value.copy(pullMotif = motif)
+        val next = evidenceFlow.value.copy(pullMotif = motif)
+        evidenceFlow.value = next
+        savedStateHandle[KEY_EVIDENCE] = Json.encodeToString(next)
     }
 
     fun updateSpecies(species: WoodSpeciesId) {
-        evidenceFlow.value = evidenceFlow.value.copy(species = species)
-        deckSpeciesFlow.value = species
+        val next = evidenceFlow.value.copy(species = species)
+        evidenceFlow.value = next
+        savedStateHandle[KEY_EVIDENCE] = Json.encodeToString(next)
+        selectDeckSpecies(species)
     }
 
     fun updateCaliperRatio(ratio: Float) {
-        evidenceFlow.value = evidenceFlow.value.copy(caliperRatio = ratio.coerceIn(4.0f, 9.0f))
+        val next = evidenceFlow.value.copy(caliperRatio = ratio.coerceIn(4.0f, 9.0f))
+        evidenceFlow.value = next
+        savedStateHandle[KEY_EVIDENCE] = Json.encodeToString(next)
     }
 
     fun updateKerfMm(kerf: Float) {
-        evidenceFlow.value = evidenceFlow.value.copy(kerfMm = kerf.coerceIn(0.4f, 2.4f))
+        val next = evidenceFlow.value.copy(kerfMm = kerf.coerceIn(0.4f, 2.4f))
+        evidenceFlow.value = next
+        savedStateHandle[KEY_EVIDENCE] = Json.encodeToString(next)
     }
 
     fun toggleEraCardFlip() {
-        flippedFlow.value = !flippedFlow.value
+        val next = !flippedFlow.value
+        flippedFlow.value = next
+        savedStateHandle[KEY_FLIPPED] = next
     }
 
     fun selectDeckSpecies(species: WoodSpeciesId) {
         deckSpeciesFlow.value = species
+        savedStateHandle[KEY_DECK_SPECIES] = species.ordinal
     }
 
     fun setPatinaYears(years: Int) {
-        patinaYearsFlow.value = years.coerceIn(0, 150)
+        val bounded = years.coerceIn(0, 150)
+        patinaYearsFlow.value = bounded
+        savedStateHandle[KEY_PATINA_YEARS] = bounded
     }
 
     fun applyDeckSpeciesToInspector() {
         val chosen = deckSpeciesFlow.value
-        evidenceFlow.value = evidenceFlow.value.copy(species = chosen)
-        activeTabFlow.value = MortiseTab.INSPECT
+        val next = evidenceFlow.value.copy(species = chosen)
+        evidenceFlow.value = next
+        savedStateHandle[KEY_EVIDENCE] = Json.encodeToString(next)
+        selectTab(MortiseTab.INSPECT)
     }
 
     fun updateRestorationInputs(transform: (RestorationInputs) -> RestorationInputs) {
-        restoInputsFlow.value = transform(restoInputsFlow.value)
+        val next = transform(restoInputsFlow.value)
+        restoInputsFlow.value = next
+        savedStateHandle[KEY_RESTO] = Json.encodeToString(next)
     }
 
     fun setConditionGrade(grade: ConditionGrade) = updateRestorationInputs { it.copy(conditionGrade = grade) }
@@ -393,10 +436,12 @@ class MortiseViewModel @JvmOverloads constructor(
 
     fun setShowNewWalkthroughDialog(show: Boolean) {
         newWalkthroughDialogFlow.value = show
+        savedStateHandle[KEY_WT_DIALOG] = show
     }
 
     fun setShowPaywall(show: Boolean) {
         paywallFlow.value = show
+        savedStateHandle[KEY_PAYWALL] = show
     }
 
     fun setDynamicColor(enabled: Boolean) {
@@ -604,6 +649,7 @@ class MortiseViewModel @JvmOverloads constructor(
 
     fun setMacroPhotoUri(uri: Uri?) {
         _sharedPhotoUri.value = uri
+        savedStateHandle[KEY_PHOTO_URI] = uri?.toString()
     }
 
     private fun publishDynamicShortcut(piece: FurniturePieceEntity) {
@@ -662,5 +708,13 @@ class MortiseViewModel @JvmOverloads constructor(
         const val ACTION_NEW_WALKTHROUGH = "com.northfield.mortiseid.ACTION_NEW_WALKTHROUGH"
         private const val KEY_TAB = "mortise_tab"
         private const val KEY_STEP = "mortise_wizard_step"
+        private const val KEY_EVIDENCE = "mortise_evidence"
+        private const val KEY_FLIPPED = "mortise_flipped"
+        private const val KEY_DECK_SPECIES = "mortise_deck_species"
+        private const val KEY_PATINA_YEARS = "mortise_patina_years"
+        private const val KEY_RESTO = "mortise_resto_inputs"
+        private const val KEY_PAYWALL = "mortise_paywall"
+        private const val KEY_WT_DIALOG = "mortise_wt_dialog"
+        private const val KEY_PHOTO_URI = "mortise_photo_uri"
     }
 }

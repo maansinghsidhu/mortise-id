@@ -80,11 +80,10 @@ object FurnitureDatingEngine {
         val flags = mutableListOf<String>()
         val isHandJoint = evidence.dovetail == DovetailType.HAND_CUT_IRREGULAR ||
             evidence.dovetail == DovetailType.HAND_CUT_FINE
-        if (isHandJoint && (
-                evidence.hardwareScrew == HardwareScrewType.EARLY_PHILLIPS_OR_POZIDRIV ||
-                    evidence.hardwareScrew == HardwareScrewType.MODERN_STAPLES_CAM
-                )
-        ) {
+        val hasModernScrew =
+            evidence.hardwareScrew == HardwareScrewType.EARLY_PHILLIPS_OR_POZIDRIV ||
+                evidence.hardwareScrew == HardwareScrewType.MODERN_STAPLES_CAM
+        if (isHandJoint && hasModernScrew) {
             flags += "Hand-cut joinery paired with post-1936 fasteners indicates " +
                 "later hardware replacement or reproduction."
         }
